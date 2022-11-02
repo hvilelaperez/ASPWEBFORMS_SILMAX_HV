@@ -98,3 +98,4 @@ Para transformar este sistema legacy en una plataforma moderna, se sugiere:
 < 2020-08-05T05:02:00 --> 
 < 2017-08-17T19:42:00 --> 
 < 2015-10-23T08:54:00 --> 
+< 2022-11-02T00:58:00 --> 
