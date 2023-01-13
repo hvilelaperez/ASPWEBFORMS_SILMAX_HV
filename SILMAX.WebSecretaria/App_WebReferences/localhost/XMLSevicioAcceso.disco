@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<discovery xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://schemas.xmlsoap.org/disco/">
+  <contractRef ref="http://localhost:4497/ServiceAcceso/XMLSevicioAcceso.asmx?wsdl" docRef="http://localhost:4497/ServiceAcceso/XMLSevicioAcceso.asmx" xmlns="http://schemas.xmlsoap.org/disco/scl/" />
+  <soap address="http://localhost:4497/ServiceAcceso/XMLSevicioAcceso.asmx" xmlns:q1="http://www.telefonica.com.pe/ServicioXml/Net/" binding="q1:XMLSevicioAccesoSoap" xmlns="http://schemas.xmlsoap.org/disco/soap/" />
+  <soap address="http://localhost:4497/ServiceAcceso/XMLSevicioAcceso.asmx" xmlns:q2="http://www.telefonica.com.pe/ServicioXml/Net/" binding="q2:XMLSevicioAccesoSoap12" xmlns="http://schemas.xmlsoap.org/disco/soap/" />
+</discovery>

@@ -1,0 +1,955 @@
+/* Estilos utilizados*/ 
+body
+{
+	SCROLLBAR-FACE-COLOR: #d6eafe;
+	SCROLLBAR-HIGHLIGHT-COLOR: #f0f0f0;
+	SCROLLBAR-SHADOW-COLOR: #0087bc;
+	SCROLLBAR-3DLIGHT-COLOR: #0087bc;
+	SCROLLBAR-ARROW-COLOR: #0087bc;
+	SCROLLBAR-TRACK-COLOR: #f5f5f5;
+	SCROLLBAR-DARKSHADOW-COLOR: #f0f0f0;
+	SCROLLBAR-BASE-COLOR: #6699cc;
+	margin-bottom: 0; 
+	margin-left: 0; 
+	margin-right: 0; 
+	margin-top: 0;	
+    vertical-align: top;      
+    /*background-color: #f3f3ff;    */
+  }
+.TextoNormal {
+	font-family: Arial;
+	font-size: 10px;
+	color: #333333;
+	text-decoration: none;
+	padding: 1px 1px 1px 1px;
+}
+.TextoNormalNegrita {
+	font-family: Arial;
+	font-size: 11px;
+	color: #333333;
+	text-decoration: none;
+	font-weight: bold;
+	padding: 0px 0px 0px;
+	text-transform: uppercase;	
+}
+.TextoEstandarLogin
+	{
+	border : 1px outset #BFC6E6;
+	background-color : #FFFFFF;
+	padding-left : 5px;
+	font-family : Tahoma;
+	font-size : 11px;
+	margin-bottom : 5px;	
+	margin-top : 5px;
+	}
+.TextoEtiqueta {
+	font-family: Arial;
+	font-size: 11px;
+	color: #000080;
+	text-decoration: none;
+	padding: 1px 1px 1px 1px;
+}
+.TextoDetalle {
+	/*font-family: Arial;
+	font-size: 11px;
+	color: #000000;
+	text-decoration: none;
+	padding: 0px 0px 0px;*/
+	border : 1px outset Gray;
+	background-color : #ffffff;  
+	font-family : Arial;   
+	text-decoration: none;
+	text-transform: none;
+	color: #000000;
+	font-size : 11px;  
+	padding: 1px 1px 1px 1px;
+}
+
+.TextoDetalleSinBorde {
+	border : 0px;
+	background-color: inherit; 
+	font-family : Arial;   
+	text-decoration: none;
+	text-transform: none;
+	font-size : 11px;  
+	color:inherit;
+}
+
+.TextoEstandar{  
+	border : 1px outset Gray;
+	background-color : #ffffff;  
+	padding: 1px 1px 1px 1px; 
+	font-family : Arial;   
+	text-decoration: none;
+	color: #000000;
+	font-size : 11px;  
+} 
+
+.TextoEstandarFijo{
+	border : 1px outset Gray;
+	background-color : #BBBBBB;
+	padding-left : 5px;
+	font-family : Tahoma;
+	font-size : 11px;
+	}	
+.TextoMayuscula {
+	font-family: Arial;
+	font-size: 9px;
+	color: #333333;
+	text-decoration: none;
+	padding: 0px 0px 0px;
+	text-transform:uppercase;
+}
+.TextoDetalleNoEditable {
+	font-family: Arial;
+	font-size: 11px;
+	color: #aca899;
+	background-color: #ffffff;
+	text-decoration: none;
+	padding: 0px 0px 0px;
+}
+.TextoDetalleMayuscula {
+	font-family: Arial;
+	font-size: 10px;
+	color: #000080;
+	text-decoration: none;
+	padding: 0px 0px 0px;
+	text-transform:uppercase;
+	/*text-align:right;*/
+}
+.TituloPrincipal
+{
+	font-size: 12px;
+	color: #ffffff;
+	font-family: Arial;
+	vertical-align:middle;
+	padding-top: 1px;
+	padding-bottom: 1px;
+	padding-left: 1px;
+	font-weight: bold;
+}
+.TituloPrincipalColor
+{
+	background-color: #a0c6e5;
+}
+.TituloPrincipalAzul
+{
+	font-size: 12px;
+	color: #003399;
+	font-family: Arial;
+	padding-top: 8px;
+	padding-bottom: 6px;
+	padding-left: 0px;
+	font-weight: bold;
+}
+.TituloPrincipalBlanco
+{
+	font-size: 12px;
+	color:White;
+	font-family: Arial;
+	font-weight: bold;
+}
+.TituloSecundario
+{
+	font-size: 12px;
+	color: #333333;
+	font-family: Arial;
+	padding-top: 8px;
+	padding-bottom: 6px;
+	padding-left: 0px;
+	font-weight: bold;
+}
+/*.Grid
+{
+	border: solid 1px #E7E7FF;
+}*/
+
+.GrillaTituloInterior
+{
+	font-family:  Arial;
+	FONT-WEIGHT: bold;
+    font-size: 10px;
+	COLOR: #ffffff;
+	FONT-FAMILY: Arial;
+	TEXT-DECORATION: none;
+	BORDER-RIGHT: #f3f3ff 1px solid;
+	BORDER-TOP: #f3f3ff 1px solid;
+	/*BACKGROUND-IMAGE: url(../images/Controls/barra_grilla.gif);*/
+	BORDER-LEFT: #f3f3ff 1px solid;
+	BORDER-BOTTOM: #f3f3ff 1px solid;
+	BACKGROUND-REPEAT: repeat-x;
+	BACKGROUND-COLOR: #5A5D8C;
+	border-color :#f3f3ff;
+	height: 24px;
+}
+
+.GrillaTituloInterior a
+{
+	font-size: 10px;
+	FONT-WEIGHT: bold;
+	color: #f3f3ff;
+	font-family:  Arial;
+	text-align: center;
+	text-transform:uppercase;
+	vertical-align:middle;
+	text-decoration:none;	
+	}
+	
+.GrillaTituloInterior a:hover
+{
+	font-size: 10px;
+	FONT-WEIGHT: bold;
+	color: #f3f3ff;
+	font-family:  Arial;
+	text-align: center;
+	text-transform:uppercase;
+	vertical-align:middle;
+	text-decoration:underline;
+	}	
+
+.GrillaTitulo
+{
+	font-family:  Arial;
+	FONT-WEIGHT: bold;
+    font-size: 10px;
+	COLOR: #ffffff;
+	FONT-FAMILY: Arial;
+	TEXT-DECORATION: none;
+	BORDER-RIGHT: #f3f3ff 1px solid;
+	BORDER-TOP: #f3f3ff 1px solid;
+	/*BACKGROUND-IMAGE: url(../images/Controls/barra_grilla.gif);*/
+	BORDER-LEFT: #f3f3ff 1px solid;
+	BORDER-BOTTOM: #f3f3ff 1px solid;
+	BACKGROUND-REPEAT: repeat-x;
+	BACKGROUND-COLOR: #00206B;
+	border-color :#f3f3ff;
+	height: 24px;
+}
+.GrillaTitulo a
+{
+	font-size: 10px;
+	FONT-WEIGHT: bold;
+	color: #f3f3ff;
+	font-family:  Arial;
+	text-align: center;
+	text-transform:uppercase;
+	vertical-align:middle;
+	text-decoration:none;	
+	}
+.GrillaTitulo a:hover
+{
+	font-size: 10px;
+	FONT-WEIGHT: bold;
+	color: #f3f3ff;
+	font-family:  Arial;
+	text-align: center;
+	text-transform:uppercase;
+	vertical-align:middle;
+	text-decoration:underline;
+	}
+
+.ItemGrilla {
+	font-size: 10px;
+	color: #000080;
+	font-family:  Arial;
+	background-color: #E0E0E0;
+	height: 10px;
+	text-align: center;
+	vertical-align:middle;
+	border-bottom-width: 1px;
+	border-bottom-style: solid;
+	border-bottom-color: #ffffff;
+}
+.ItemGrilla a{
+	font-size: 10px;
+	color: #000080;
+	font-family:  Arial;
+	padding: 5px 3px 3px 6px;
+	height: 10px;
+	text-align:center;
+	vertical-align:middle;
+}
+/* ESTILOS QUE SE UTILIZAN PARA EL SCRIPT DE LA GRILLA */
+.ItemGrillaPasarMouse {
+	font-size: 10px;
+	color: #000080;
+	font-family:  Arial;
+	background-color: #ffe8dd;
+	height: 10px;
+	text-align: center;
+	vertical-align:middle;
+	border-bottom-width: 1px;
+	border-bottom-style: solid;
+	border-bottom-color: #ffffff;
+}
+.ItemGrillaPasarMouse a{
+	font-size: 10px;
+	color: #000080;
+	font-family:  Arial;
+	padding: 5px 3px 3px 6px;
+	height: 10px;
+	text-align:center;
+	vertical-align:middle;
+}
+
+.ItemGrillaHacerClick {
+	font-size: 10px;
+	color: #000080;
+	font-family:  Arial;
+	background-color: #D2EF3C;
+	height: 10px;
+	text-align: center;
+	vertical-align:middle;
+	border-bottom-width: 1px;
+	border-bottom-style: solid;
+	border-bottom-color: #ffffff;
+}
+.ItemGrillaHacerClick a{
+	font-size: 10px;
+	color: #000080;
+	font-family:  Arial;
+	padding: 5px 3px 3px 6px;
+	height: 10px;
+	text-align:center;
+	vertical-align:middle;
+}
+/* FIN DEL ESTILOS QUE SE UTILIZAN PARA EL SCRIPT DE LA GRILLA */
+.ItemGrillaJustificado {
+	font-size: 11px;
+	color: #000080;
+	font-family:  Arial;
+	background-color: #DDDDDD;
+	height: 10px;
+	text-align: justify;
+	vertical-align:middle;
+	border-bottom-width: 1px;
+	border-bottom-style: solid;
+	border-bottom-color: #ffffff;
+}
+.ItemGrillaJustificado a{
+	font-size: 11px;
+	color: #000080;
+	font-family:  Arial;
+	padding: 5px 3px 3px 6px;
+	height: 10px;
+	text-align:justify;
+	vertical-align:middle;
+}
+.AlternateItemGrillaJustificado{
+	font-size: 11px;
+	font-family:  Arial;
+	color: #000080;
+	background-color: #EEEEEE;
+	height: 10px;
+	text-align:justify;
+	vertical-align:middle;
+}
+.AlternateItemGrillaJustificado a{
+	font-size: 11px;
+	color: #000080;
+	font-family:  Arial;
+	padding: 5px 3px 3px 6px;
+	height: 10px;
+	text-align:justify;
+	vertical-align:top;
+}
+.AlternateItemGrillaJustificado a.hover{
+	font-size: 11px;
+	color: #335EB4;
+	font-family:  Arial;
+	padding: 5px 3px 3px 6px;
+	height: 10px;
+	text-align:justify;
+	vertical-align:top;
+}
+.AlternateItemGrilla{
+	font-size: 10px;
+	font-family:  Arial;
+	color: #000080;
+	background-color: #EFEFEF;
+	height: 10px;
+	text-align:center;
+	vertical-align:middle;
+}
+.AlternateItemGrilla a{
+	font-size: 10px;
+	color: #000080;
+	font-family:  Arial;
+	padding: 5px 3px 3px 6px;
+	height: 10px;
+	text-align:center;
+	vertical-align:top;
+}
+.AlternateItemGrilla a.hover{
+	font-size: 10px;
+	color: #335EB4;
+	font-family:  Arial;
+	padding: 5px 3px 3px 6px;
+	height: 10px;
+	text-align:center;
+	vertical-align:top;
+}
+.ItemGrillaSinBorde
+{
+	font-size: 11px;
+	color: #333333;
+	font-family:  Arial;
+	padding-right: 3px;
+	padding-left: 6px;
+	border-left-color: #f7f7f7;
+	padding-bottom: 3px;
+	vertical-align:top;
+	border-top-style: solid;
+	border-top-color: #f7f7f7;
+	padding-top: 5px;
+	border-bottom: #f7f7f7 1px solid;
+	border-right-style: solid;
+	border-left-style: solid;
+	height: 25px;
+	background-color: #f7f7f7;
+	border-right-color: #f7f7f7;
+}
+.ItemGrillaSinColor 
+{
+	font-size: 9px;
+	color:#000099;
+	font-family:  Arial;
+	vertical-align: top;
+	height: 10px;
+}
+.ItemGrillaNormal
+{
+	font-size: 12px;
+	color: #000080;/*#333333;*/
+	background-color: #DDDDDD;
+	font-family:  Arial;
+	padding: 5px 3px 3px 6px;
+	height: 20px;
+	vertical-align: top;
+}
+.FooterGrilla
+{
+	font-size: 10px;
+	font-weight:bolder;
+	color: #333333;
+	font-family:  Arial;
+	border-bottom: #cccccc 1px solid;
+	/*padding-right: 3px;
+	padding-left: 6px;
+	padding-bottom: 3px;
+	padding-top: 5px;*/
+	vertical-align:middle;
+	height: 10px;
+	background-color: #f7f7f7;
+	text-decoration: none;
+}
+
+.PagerGrilla {
+	font-size: 10px;
+	font-family:  Arial;
+	padding: 4px;
+	vertical-align:middle;
+	text-align:center;
+	text-decoration: none;	
+}
+.ItemGrillaLink:link 
+{		
+	font-family: Arial;
+	font-variant: inherit;
+	font-style: inherit;
+	font-size: 10px;
+	color:red;
+	/*text-decoration: none;	*/
+}
+.ItemGrillaLink:hover
+{
+	font-family: Arial;
+	font-size: 11px;
+	color: red;
+    /*text-decoration: none;	*/			
+}
+.ItemGrillaLink:active
+{		
+	font-family: Arial;
+	font-size: 11px;
+	color: blue;
+	/*text-decoration: none;*/
+}
+
+.ResultadoBusqueda
+{
+	font-size: 10px;
+	color: #666666;
+	font-family:  Arial;
+	padding:2px 2px 2px 2px;
+}
+
+.TextoRojoNegrita
+{
+	font-weight: bold;
+	font-size: 12px;
+	color: red;
+	text-decoration: none;
+}
+.TextoRojo
+{
+	font-weight: bold;
+	font-size: 11px;
+	color: red;
+	text-decoration: none;
+}
+.TextoNegroNegrita
+{
+	font-weight: bold;
+	font-size: 12px;
+	color: black;
+	text-decoration: none;
+}
+.TextoNegro
+{
+	font-size: 12px;
+	color: black;
+	text-decoration: none;
+}
+.TextoAzulNegrita
+{
+	font-weight: bold;
+	font-size: 11px;
+	color: #06507d;
+	font-family: 'Arial';
+	text-decoration: none;
+}
+.TextoAzul
+{
+	font-family: Arial;
+	font-size: 11px;
+	color: #06507d;
+	text-decoration: none;
+}
+.TablaBordeDetalle
+{
+	border-color:#f3f3ff;
+	width:100%
+}
+.TablaFilaTitulo
+{
+	height: 24px;
+	background-color:#00086B;
+	/*background-image:url(../Images/Controls/barra_titulo.gif);*/
+	border:0;
+}
+
+/*.TablaFilaImpar
+{
+	background-color: #F7F7F7; 
+}
+.TablaFilaPar
+{
+	background-color: #F7F7F7; 
+}*/
+
+
+.TablaFilaTituloControl
+{
+	height: 24px;
+	background-color:#00086B;
+	border:0;
+}
+.TablaColumnaDetalle
+{
+	/*FONT-FAMILY : Arial;   
+	TEXT-DECORATION: none;
+	COLOR: #000000;*/
+	/*BORDER-TOP-WIDTH: 0px; 
+	BORDER-LEFT-WIDTH: 0px; 
+	BORDER-BOTTOM-WIDTH: 0px; 
+	BORDER-RIGHT-WIDTH: 0px;*/
+	BACKGROUND: #F7F7F7; 
+	TEXT-ALIGN: left; 
+	PADDING-BOTTOM: 0px; 
+	PADDING-TOP: 0px; 
+	PADDING-RIGHT: 5px; 
+	PADDING-LEFT: 3px; 	
+}	
+.TablaColumnaEtiqueta
+{
+	/*font-family: Arial;
+	font-size: 11px;
+	text-decoration: none;
+	BORDER-TOP-WIDTH: 0px; 
+	BORDER-BOTTOM-WIDTH: 0px;
+	BORDER-LEFT-WIDTH: 0px; 
+	COLOR: #000084;
+	BORDER-RIGHT-WIDTH: 0px*/	
+	BACKGROUND: #ECECEC; 	 
+	PADDING-BOTTOM: 0px; 	
+	PADDING-TOP: 0px; 
+	PADDING-RIGHT: 5px; 
+	PADDING-LEFT: 3px; 
+	TEXT-ALIGN: right; 	
+}
+.TablaFilaEtiqueta
+{
+	BORDER-TOP-WIDTH: 1px; 
+	BORDER-BOTTOM-WIDTH: 1px;
+	BORDER-LEFT-WIDTH: 1px; 
+	BORDER-RIGHT-WIDTH: 1px;
+	border-color: #5279A5;
+	BACKGROUND: #EFEFEF; 	 
+	PADDING-BOTTOM: 1px; 	
+	PADDING-TOP: 1px; 
+	PADDING-RIGHT: 1px; 
+	PADDING-LEFT: 1px; 
+	height: 25px; 	
+}
+
+.BordePunteado 
+{
+	BORDER-RIGHT: #aaaaaa 1px dotted; BORDER-TOP: #aaaaaa 1px dotted; BORDER-LEFT: #aaaaaa 1px dotted; BORDER-BOTTOM: #aaaaaa 1px dotted; BACKGROUND-COLOR: #f5f5f5
+}
+
+Table.tablaFiltros {
+	WIDTH: 100%; 
+	padding: 1px; 
+	border-spacing: 1px ; 	
+	}
+
+Table.tablaFiltros TD.input 
+{
+	FONT-FAMILY : Arial;   
+	TEXT-DECORATION: none;
+	COLOR: #000000;
+	BACKGROUND: #F7F7F7; 
+	BORDER-TOP-WIDTH: 0px; 
+	BORDER-LEFT-WIDTH: 0px; 
+	BORDER-BOTTOM-WIDTH: 0px; 
+	BORDER-RIGHT-WIDTH: 0px;
+	TEXT-ALIGN: left; 
+	PADDING-BOTTOM: 0px; 
+	PADDING-TOP: 0px; 
+	PADDING-RIGHT: 5px; 
+	PADDING-LEFT: 3px; 	
+	}
+	
+Table.tablaFiltros TD.control 
+{
+	font-family: Arial;
+	font-size: 11px;
+	text-decoration: none;
+	BORDER-TOP-WIDTH: 0px; 
+	PADDING-RIGHT: 5px; 
+	PADDING-LEFT: 15px; 
+	BORDER-LEFT-WIDTH: 0px; 
+	BACKGROUND: #ECECEC; 
+	BORDER-BOTTOM-WIDTH: 0px; 
+	PADDING-BOTTOM: 5px; 
+	COLOR: #000084;
+	PADDING-TOP: 5px; 
+	TEXT-ALIGN: right; 
+	BORDER-RIGHT-WIDTH: 0px
+	}
+
+Table.tabla {
+	WIDTH: 100%; 
+	padding: 1px; 
+	border-spacing: 1px ; 
+}
+
+Table.tabla TD 
+{
+	BACKGROUND:none;
+	font:none;
+	/*PADDING-RIGHT: 5px; 
+	PADDING-LEFT: 5px; 
+	BACKGROUND: #fff; 
+	PADDING-BOTTOM: 5px; 
+	FONT: 0.9em/1.5em "Trebuchet MS", Tahoma, Arial, sans-serif; 
+	PADDING-TOP: 5px; 
+*/
+}
+
+Table.tabla TD TD
+{
+	background:none;
+}
+
+Table.tabla TD.principal 
+{
+	BORDER-TOP-WIDTH: 0px; 
+	PADDING-RIGHT: 5px; 
+	PADDING-LEFT: 5px; 
+	PADDING-BOTTOM: 5px; 
+	PADDING-TOP: 5px; 
+	BACKGROUND: #DADADA; 
+	BORDER-LEFT-WIDTH: 0px; 
+	BORDER-BOTTOM-WIDTH: 0px; 
+	BORDER-RIGHT-WIDTH: 0px;
+	font-family: Arial;
+	font-size: 11px;
+	COLOR: #274384; /*#313031; */
+	border-color:White;
+	TEXT-ALIGN: left; 
+	font-weight: bold;
+	}
+	
+Table.tabla TD.etiqueta {
+	FONT-FAMILY: Arial;
+	FONT-SIZE: 11px;
+	TEXT-DECORATION: none;
+	BORDER-TOP-WIDTH: 0px; 
+	BORDER-LEFT-WIDTH: 0px; 
+	BORDER-BOTTOM-WIDTH: 0px; 
+	BORDER-RIGHT-WIDTH: 0px;
+	PADDING-RIGHT: 5px; 
+	PADDING-LEFT: 15px; 
+	PADDING-BOTTOM: 5px; 
+	PADDING-TOP: 5px; 
+	BACKGROUND: #ECECEC; 
+	COLOR: #000084;
+	TEXT-ALIGN: right; 
+}
+
+.Titulo
+{
+	PADDING-RIGHT: 5px; 
+	PADDING-LEFT: 5px; 
+	PADDING-BOTTOM: 5px; 
+	PADDING-TOP: 5px; 
+	BACKGROUND: #EFEFEF;
+	font-family: Arial;
+	font-size: 11px;
+	COLOR: #313031; /*#313031; */
+	TEXT-ALIGN: left; 
+	font-weight: bold;
+	border:0px;
+	border-style: solid;
+
+	border-left-color: #ff0000;
+	}
+
+.TituloEtiqueta
+{
+	FONT-FAMILY: Arial;
+	FONT-SIZE: 11px;
+	TEXT-DECORATION: none;
+	BORDER-TOP-WIDTH: 0px; 
+	BORDER-LEFT-WIDTH: 0px; 
+	BORDER-BOTTOM-WIDTH: 0px; 
+	BORDER-RIGHT-WIDTH: 0px;
+	PADDING-RIGHT: 5px; 
+	PADDING-LEFT: 15px; 
+	PADDING-BOTTOM: 5px; 
+	PADDING-TOP: 5px; 
+	BACKGROUND: #ECECEC; 
+	COLOR: #000084;
+	TEXT-ALIGN: right; 
+	}	
+
+/*********** MENU **********/
+.MENUmenustyle 
+{
+	border:0px ;
+	background-color: #e5e5e5;
+	color: #000000;
+}
+.MENUsubMenuItem
+{
+	text-align:left;
+	color: #323232;
+	background-color: #fcfcf9;		
+}
+.MENUmenuitem
+{
+	padding-right: 8px;
+	padding-left: 4px;
+	font-size: 11px;
+	padding-bottom: 2px;
+	cursor:pointer;
+	padding-top: 2px;
+	font-family: Arial;
+	border-style:solid;
+	border-width: 1px;
+	border-color: #e5e5e5;
+}
+.MENUmouseover
+{
+	padding-right: 8px;
+	padding-left: 4px;
+	font-size: 11px;
+	padding-bottom: 2px;
+	cursor: pointer;
+	padding-top: 2px;
+	font-family: Arial;
+	color: #000000;
+	background-color:#c7ee01;
+	border-width: 1px;
+	border-style: inset;/*window-inset;*/
+	border-color: #a2c5eb;
+}
+/**********************************/
+.BotonCalendario{
+	font-family:arial,sans-serif;
+	font-size:11px;
+	background-image:url(../Images/Controls/boton_parte_centro.gif);
+	border-right: 1px solid #010370;
+	border-left: 1px solid #010370;
+	border-top: 1px solid #010370;
+	border-bottom: 1px solid #010370;
+	color:#000066;
+	text-decoration:none;
+	cursor: hand;
+	margin-right : 0px;
+	/*height: 18px;*/
+	}
+	
+	
+.BotonEstandar{
+	font-family:arial,sans-serif;
+	font-size:11px;
+	background-image:url(../Images/Controls/boton_parte_centro.gif);
+	border-right: 1px solid #010370;
+	border-left: 1px solid #010370;
+	border-top: 1px solid #010370;
+	border-bottom: 1px solid #010370;
+	color:#000066;
+	text-decoration:none;
+	cursor: hand;
+	margin-right : 0px;
+	height: 18px;
+	width:70px; 
+	}
+.BotonEstandarTabActivo{
+	font-family: arial,sans-serif;
+	font-size: 10px;
+	/*background-image:url(../Images/Controls/boton_parte_centro.gif);*/
+	background-color: #efefef;
+	border-right: 1px solid #010370;
+	border-left: 1px solid #010370;
+	border-top: 1px solid #010370;
+	border-bottom: 1px solid #010370;
+	color:#000066;
+	text-decoration:none;
+	text-align: center;
+	cursor: hand;
+	margin-right: 1px;
+	margin-bottom: 0px;
+	height: 25px;	
+	width: 110px;
+	}
+.BotonEstandarTabInactivo{
+	font-family: arial,sans-serif;
+	font-size: 10px;
+	/*background-image:url(../Images/Controls/boton_parte_centro.gif);*/
+	border-right: 1px solid #010370;
+	border-left: 1px solid #010370;
+	border-top: 1px solid #010370;
+	border-bottom: 1px solid #010370;
+	color:#ffffff;
+	text-decoration:none;
+	text-align: center;
+	cursor: hand;
+	margin-right : 1px;
+	margin-bottom: 0px;
+	height: 25px;
+	width: 110px;	
+	background: #5279A5;
+		}
+.BotonEstandarPrincipal{
+	font-family:arial,sans-serif;
+	font-size:12px;
+	font-weight: bold;
+	background-image:url(../Images/Controls/boton_parte_centro.gif);
+	border-right: 1px solid #010370;
+	border-left: 1px solid #010370;
+	border-top: 1px solid #010370;
+	border-bottom: 1px solid #010370;
+	color:#000066;
+	text-decoration:none;
+	cursor: hand;
+	margin-right: 0px;
+	height: 24px;
+	width: 100px; 
+	}
+
+/*Fila Seleccionada*/
+.FilaSeleccionada
+{
+	background-color: #FFFFCC; 
+	}
+	
+/********Estilos del Menu***************/
+
+.level1
+{
+    color: #000080;
+    background-color: #FBFFFC;
+    font-variant: small-caps;
+    font-family:verdana,tahoma,helvetica;
+    font-size:10pt;
+    text-decoration: none;
+    /*font-weight: bold;*/
+}
+
+.level2
+{
+    color: #000080;
+    background-color: #FBFFFC;
+    font-variant: small-caps;
+    font-family:verdana,tahoma,helvetica;
+    font-size:10pt;
+    text-decoration: none;
+    /*font-weight: bold;*/
+}
+
+.level3
+{
+    color: #000080;
+    background-color: #FBFFFC;
+    font-variant: small-caps;
+    font-family:verdana,tahoma,helvetica;
+    font-size:10pt;
+    text-decoration: none;
+    /*font-weight: bold;*/
+}
+
+.hoverstyle
+{
+    color: red;
+    background-color: #FBFFFC;
+    font-variant: small-caps;
+    font-family:verdana,tahoma,helvetica;
+    font-size:10pt;
+    text-decoration: none;
+    /*font-weight: bold;*/
+}
+       
+.sublevel1
+{
+    color: #000080;
+    background-color: #FBFFFC;
+    font-variant: small-caps;
+    font-family: verdana,tahoma,helvetica;
+    font-size: 10pt;
+     text-decoration: none;
+   font-weight: bold;
+}  
+
+.modalBackground {
+	background-color:Olive;
+	filter:alpha(opacity=70);
+	opacity:0.7;
+}
+
+.modalPopup {
+	background-color:#ffffff;
+	border-width:3px;
+	border-style:solid;
+	border-color:Gray;
+	padding:3px;	
+	vertical-align: middle;
+	text-align: center;
+	height: auto;
+	width: auto;	
+}
+
+

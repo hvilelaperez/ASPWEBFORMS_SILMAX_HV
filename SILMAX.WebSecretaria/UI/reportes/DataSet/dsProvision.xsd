@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dsProvision" targetNamespace="http://tempuri.org/dsProvision.xsd" xmlns:mstns="http://tempuri.org/dsProvision.xsd" xmlns="http://tempuri.org/dsProvision.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+        </Connections>
+        <Tables>
+        </Tables>
+        <Sources>
+        </Sources>
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dsProvision" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="DtProvision">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="expec_iIdExpediente" type="xs:string" minOccurs="0" />
+              <xs:element name="expec_vNumeroExpediente" type="xs:string" minOccurs="0" />
+              <xs:element name="vRelevancia" type="xs:string" minOccurs="0" />
+              <xs:element name="vPretension" type="xs:string" minOccurs="0" />
+              <xs:element name="vDemandante" type="xs:string" minOccurs="0" />
+              <xs:element name="vDemandado" type="xs:string" minOccurs="0" />
+              <xs:element name="eatpc_nMontoPretension" type="xs:string" minOccurs="0" />
+              <xs:element name="vAbreviaturaMoneda" type="xs:string" minOccurs="0" />
+              <xs:element name="MontoPosible" type="xs:string" minOccurs="0" />
+              <xs:element name="MontoProbable" type="xs:string" minOccurs="0" />
+              <xs:element name="MontoRemoto" type="xs:string" minOccurs="0" />
+              <xs:element name="eappc_nProvisionInteres" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DtParametro">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="TipoExpediente" type="xs:string" minOccurs="0" />
+              <xs:element name="Empresa" type="xs:string" minOccurs="0" />
+              <xs:element name="Moneda" type="xs:string" minOccurs="0" />
+              <xs:element name="Periodo" type="xs:string" minOccurs="0" />
+              <xs:element name="FechaRealizacion" type="xs:string" minOccurs="0" />
+              <xs:element name="Realizador" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

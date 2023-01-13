@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dsDatosMarca" targetNamespace="http://tempuri.org/dsDatosMarca.xsd" xmlns:mstns="http://tempuri.org/dsDatosMarca.xsd" xmlns="http://tempuri.org/dsDatosMarca.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+        </Connections>
+        <Tables>
+        </Tables>
+        <Sources>
+        </Sources>
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dsDatosMarca" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="DtDatosMarca">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="expec_iIdExpediente" type="xs:int" minOccurs="0" />
+              <xs:element name="expec_vNumeroExpediente" type="xs:string" minOccurs="0" />
+              <xs:element name="aatec_iIdAsunto_AreaGestion_TipoExpediente" type="xs:int" minOccurs="0" />
+              <xs:element name="vAsunto" type="xs:string" minOccurs="0" />
+              <xs:element name="asesc_iIdAsesor" type="xs:int" minOccurs="0" />
+              <xs:element name="asesc_vNombreAsesor" type="xs:string" minOccurs="0" />
+              <xs:element name="tablc_iIdCodigoTipoMarca" type="xs:int" minOccurs="0" />
+              <xs:element name="vMarca" type="xs:string" minOccurs="0" />
+              <xs:element name="tablc_iIdCodigoClaseMarca" type="xs:int" minOccurs="0" />
+              <xs:element name="vClase" type="xs:string" minOccurs="0" />
+              <xs:element name="expec_vDescripcionMarca" type="xs:string" minOccurs="0" />
+              <xs:element name="expec_dFechaVigenciaRegistro" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="peemc_iIdPersonaEmpresa" type="xs:int" minOccurs="0" />
+              <xs:element name="peemc_vNombrePersonaEmpresa" type="xs:string" minOccurs="0" />
+              <xs:element name="tablc_iIdCodigoLitigante" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DtParametros">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Fechas" type="xs:string" minOccurs="0" />
+              <xs:element name="Marca" type="xs:string" minOccurs="0" />
+              <xs:element name="Empresa" type="xs:string" minOccurs="0" />
+              <xs:element name="Rol" type="xs:string" minOccurs="0" />
+              <xs:element name="Clase" type="xs:string" minOccurs="0" />
+              <xs:element name="Asesor" type="xs:string" minOccurs="0" />
+              <xs:element name="Expediente" type="xs:string" minOccurs="0" />
+              <xs:element name="Asunto" type="xs:string" minOccurs="0" />
+              <xs:element name="Denominacion" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

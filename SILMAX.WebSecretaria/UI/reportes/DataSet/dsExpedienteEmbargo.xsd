@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dsExpedienteEmbargo" targetNamespace="http://tempuri.org/dsExpedienteEmbargo.xsd" xmlns:mstns="http://tempuri.org/dsExpedienteEmbargo.xsd" xmlns="http://tempuri.org/dsExpedienteEmbargo.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+        </Connections>
+        <Tables>
+        </Tables>
+        <Sources>
+        </Sources>
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dsExpedienteEmbargo" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="DtEmbargos">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="tablc_vDescripcion_TipoEmbargo" type="xs:string" minOccurs="0" />
+              <xs:element name="expec_iIdExpediente" type="xs:string" minOccurs="0" />
+              <xs:element name="Area" type="xs:string" minOccurs="0" />
+              <xs:element name="Expediente" type="xs:string" minOccurs="0" />
+              <xs:element name="peemc_vNombrePersonaEmpresa" type="xs:string" minOccurs="0" />
+              <xs:element name="eatmc_vCentroRecaudacion" type="xs:string" minOccurs="0" />
+              <xs:element name="entic_vNombreEntidadDependencia" type="xs:string" minOccurs="0" />
+              <xs:element name="entcc_vNumeroCuenta" type="xs:string" minOccurs="0" />
+              <xs:element name="expec_vNumeroExpediente" type="xs:string" minOccurs="0" />
+              <xs:element name="eatmc_vDescripcion" type="xs:string" minOccurs="0" />
+              <xs:element name="eatmc_vNumeroDocumento" type="xs:string" minOccurs="0" />
+              <xs:element name="peemc_vDemandante" type="xs:string" minOccurs="0" />
+              <xs:element name="peemc_vDemandado" type="xs:string" minOccurs="0" />
+              <xs:element name="eatec_vJuzgado" type="xs:string" minOccurs="0" />
+              <xs:element name="eatmc_dFechaMedidaCautelar" type="xs:string" minOccurs="0" />
+              <xs:element name="eatmc_vMoneda" type="xs:string" minOccurs="0" />
+              <xs:element name="MontoAbono" type="xs:string" minOccurs="0" />
+              <xs:element name="MontoCargo" type="xs:string" minOccurs="0" />
+              <xs:element name="MontoInformativaBloqueo" type="xs:string" minOccurs="0" />
+              <xs:element name="MontoInformativaRetencion" type="xs:string" minOccurs="0" />
+              <xs:element name="MontoNotificado" type="xs:string" minOccurs="0" />
+              <xs:element name="MontoRetencion" type="xs:string" minOccurs="0" />
+              <xs:element name="eatmc_nMontoOrdenado" type="xs:string" minOccurs="0" />
+              <xs:element name="MontoEntregaConsignacion" type="xs:string" minOccurs="0" />
+              <xs:element name="NumeroNota" type="xs:string" minOccurs="0" />
+              <xs:element name="eatmc_vTipoNota" type="xs:string" minOccurs="0" />
+              <xs:element name="CantidadNotas" type="xs:string" minOccurs="0" />
+              <xs:element name="eatmc_vEstadoNota" type="xs:string" minOccurs="0" />
+              <xs:element name="eatmc_iIndAnulacion" type="xs:string" minOccurs="0" />
+              <xs:element name="asesc_vNombreAsesor" type="xs:string" minOccurs="0" />
+              <xs:element name="vProvincia" type="xs:string" minOccurs="0" />
+              <xs:element name="expec_vEstado" type="xs:string" minOccurs="0" />
+              <xs:element name="MontoTotalSoles" type="xs:string" minOccurs="0" />
+              <xs:element name="MontoTotalDolar" type="xs:string" minOccurs="0" />
+              <xs:element name="tablc_iIdCodigoMoneda" type="xs:string" minOccurs="0" />
+              <xs:element name="MontoTotalSolesCargo" type="xs:string" minOccurs="0" />
+              <xs:element name="MontoTotalDolarCargo" type="xs:string" minOccurs="0" />
+              <xs:element name="MontoTotalSolesInformativaRetencion" type="xs:string" minOccurs="0" />
+              <xs:element name="MontoTotalDolarInformativaRetencion" type="xs:string" minOccurs="0" />
+              <xs:element name="MontoTotalSolesInformativaBloqueo" type="xs:string" minOccurs="0" />
+              <xs:element name="MontoTotalDolarInformativaBloqueo" type="xs:string" minOccurs="0" />
+              <xs:element name="MontoTotalSolesAbono" type="xs:string" minOccurs="0" />
+              <xs:element name="MontoTotalDolarAbono" type="xs:string" minOccurs="0" />
+              <xs:element name="MontoTotalSolesNotificado" type="xs:string" minOccurs="0" />
+              <xs:element name="MontoTotalDolarNotificado" type="xs:string" minOccurs="0" />
+              <xs:element name="MontoTotalSolesRetencion" type="xs:string" minOccurs="0" />
+              <xs:element name="MontoTotalDolarRetencion" type="xs:string" minOccurs="0" />
+              <xs:element name="MontoTotalSolesEntregaConsignacion" type="xs:string" minOccurs="0" />
+              <xs:element name="MontoTotalDolarEntregaConsignacion" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DtParametros">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Resultado" type="xs:string" minOccurs="0" />
+              <xs:element name="Cliente" type="xs:string" minOccurs="0" />
+              <xs:element name="Banco" type="xs:string" minOccurs="0" />
+              <xs:element name="TipoExpediente" type="xs:string" minOccurs="0" />
+              <xs:element name="FechaEmision" type="xs:string" minOccurs="0" />
+              <xs:element name="MemoInformativo" type="xs:string" minOccurs="0" />
+              <xs:element name="Departamento" type="xs:string" minOccurs="0" />
+              <xs:element name="TipoEmbargo" type="xs:string" minOccurs="0" />
+              <xs:element name="CentroRecaudacion" type="xs:string" minOccurs="0" />
+              <xs:element name="DocumentoRegistro" type="xs:string" minOccurs="0" />
+              <xs:element name="Region" type="xs:string" minOccurs="0" />
+              <xs:element name="TipoNota" type="xs:string" minOccurs="0" />
+              <xs:element name="Demandado" type="xs:string" minOccurs="0" />
+              <xs:element name="EstadoNota" type="xs:string" minOccurs="0" />
+              <xs:element name="Distrito" type="xs:string" minOccurs="0" />
+              <xs:element name="NroExpediente" type="xs:string" minOccurs="0" />
+              <xs:element name="Demandante" type="xs:string" minOccurs="0" />
+              <xs:element name="Juzgado" type="xs:string" minOccurs="0" />
+              <xs:element name="Provincia" type="xs:string" minOccurs="0" />
+              <xs:element name="Situacion" type="xs:string" minOccurs="0" />
+              <xs:element name="Nrocuenta" type="xs:string" minOccurs="0" />
+              <xs:element name="Asesor" type="xs:string" minOccurs="0" />
+              <xs:element name="EstadoExpediente" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

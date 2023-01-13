@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dsEgreso" targetNamespace="http://tempuri.org/dsEgreso.xsd" xmlns:mstns="http://tempuri.org/dsEgreso.xsd" xmlns="http://tempuri.org/dsEgreso.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+        </Connections>
+        <Tables>
+        </Tables>
+        <Sources>
+        </Sources>
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dsEgreso" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="DtEgresos">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="expec_iIdExpediente" msdata:Caption="agtec_iIdAreaGestion_TipoExpediente" type="xs:int" minOccurs="0" />
+              <xs:element name="expec_vNumeroExpediente" type="xs:string" minOccurs="0" />
+              <xs:element name="tablc_vDescripcion_Asunto" type="xs:string" minOccurs="0" />
+              <xs:element name="aagtc_iIdAsesor_AreaGestion_TipoExpediente" type="xs:string" minOccurs="0" />
+              <xs:element name="asesc_vNombreAsesor" type="xs:string" minOccurs="0" />
+              <xs:element name="peemc_iIdPersonaEmpresa" type="xs:string" minOccurs="0" />
+              <xs:element name="tablc_iIdCodigoModalidadEgreso" type="xs:string" minOccurs="0" />
+              <xs:element name="tablc_vDescripcion_Modalidad" type="xs:string" minOccurs="0" />
+              <xs:element name="tablc_vDescripcion_TipoEgreso" type="xs:string" minOccurs="0" />
+              <xs:element name="tablc_iIdCodigoEstadoPago" type="xs:string" minOccurs="0" />
+              <xs:element name="tablc_vDescripcion_EstadoEgreso" type="xs:string" minOccurs="0" />
+              <xs:element name="eamec_dFechaModifica" type="xs:decimal" minOccurs="0" />
+              <xs:element name="tablc_iIdCodigoViaPago" type="xs:string" minOccurs="0" />
+              <xs:element name="tablc_vDescripcion_ViaPago" type="xs:string" minOccurs="0" />
+              <xs:element name="atgec_iIdAreaGestion_TipoExpediente_GrupoEgreso" type="xs:string" minOccurs="0" />
+              <xs:element name="tablc_vDescripcion_GrupoEgreso" type="xs:string" minOccurs="0" />
+              <xs:element name="atgcc_iIdAreaGestion_TipoExpediente_GrupoEgreso_CuadroTasa" type="xs:string" minOccurs="0" />
+              <xs:element name="tablc_vDescripcion_CuadroTasa" type="xs:string" minOccurs="0" />
+              <xs:element name="agccc_iIdAreaGestion_TipoExpediente_GrupoEgreso_CuadroTasa_Concepto" type="xs:string" minOccurs="0" />
+              <xs:element name="tablc_vDescripcion_ConceptoEgreso" type="xs:string" minOccurs="0" />
+              <xs:element name="tablc_iIdCodigoMoneda" type="xs:string" minOccurs="0" />
+              <xs:element name="TipoMoneda" type="xs:string" minOccurs="0" />
+              <xs:element name="eamec_nMontoEgreso" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DtEgresos_PagoFijo">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="expec_iIdExpediente" type="xs:int" minOccurs="0" />
+              <xs:element name="expec_vNumeroExpediente" type="xs:string" minOccurs="0" />
+              <xs:element name="agtec_iIdAreaGestion_TipoExpediente" type="xs:string" minOccurs="0" />
+              <xs:element name="vTipoExpediente" type="xs:string" minOccurs="0" />
+              <xs:element name="asesc_iIdAsesor" type="xs:string" minOccurs="0" />
+              <xs:element name="asesc_vNombreAsesor" type="xs:string" minOccurs="0" />
+              <xs:element name="vFechaAprobacionSAP" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="vFechaGeneracionCheque" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="vFechaCertificado" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="tablc_iIdTablaCodigoMoneda" type="xs:int" minOccurs="0" />
+              <xs:element name="tablc_iIdCodigoMoneda" type="xs:int" minOccurs="0" />
+              <xs:element name="TipoMoneda" type="xs:string" minOccurs="0" />
+              <xs:element name="eamec_nMontoEgreso" type="xs:decimal" minOccurs="0" />
+              <xs:element name="eamec_dFechaRegistra" type="xs:dateTime" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DtEgresos_PagoFijo_DtParametro">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="TipoExpediente" type="xs:string" minOccurs="0" />
+              <xs:element name="PeriodoRegistro" type="xs:string" minOccurs="0" />
+              <xs:element name="Asesor" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DtEgresos_DtParametro">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="TipoExpediente" type="xs:string" minOccurs="0" />
+              <xs:element name="NroExpediente" type="xs:string" minOccurs="0" />
+              <xs:element name="Asunto" type="xs:string" minOccurs="0" />
+              <xs:element name="Litigante" type="xs:string" minOccurs="0" />
+              <xs:element name="Empresa" type="xs:string" minOccurs="0" />
+              <xs:element name="Asesor" type="xs:string" minOccurs="0" />
+              <xs:element name="Modalidad" type="xs:string" minOccurs="0" />
+              <xs:element name="ViaPago" type="xs:string" minOccurs="0" />
+              <xs:element name="TipoEgreso_x0020_" type="xs:string" minOccurs="0" />
+              <xs:element name="Grupo" type="xs:string" minOccurs="0" />
+              <xs:element name="CuadroTasa" type="xs:string" minOccurs="0" />
+              <xs:element name="ConceptoTasa_x0020_" type="xs:string" minOccurs="0" />
+              <xs:element name="EstadoEgreso" type="xs:string" minOccurs="0" />
+              <xs:element name="RangoFechaEstado" type="xs:string" minOccurs="0" />
+              <xs:element name="Moneda" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

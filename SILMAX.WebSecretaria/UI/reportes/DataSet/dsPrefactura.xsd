@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dsPrefactura" targetNamespace="http://tempuri.org/dsPrefactura.xsd" xmlns:mstns="http://tempuri.org/dsPrefactura.xsd" xmlns="http://tempuri.org/dsPrefactura.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+        </Connections>
+        <Tables>
+        </Tables>
+        <Sources>
+        </Sources>
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dsPrefactura" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="DtPrefactura">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="idPrefacturaTipo" type="xs:string" minOccurs="0" />
+              <xs:element name="asesc_iIdAsesor" type="xs:string" minOccurs="0" />
+              <xs:element name="prefc_iPaquetePrefactura" type="xs:string" minOccurs="0" />
+              <xs:element name="prefc_iIdPreFactura" type="xs:string" minOccurs="0" />
+              <xs:element name="peatc_iIdPeriodo_AreaGestion_TipoExpediente" type="xs:string" minOccurs="0" />
+              <xs:element name="prefc_dFechaPrefactura" type="xs:string" minOccurs="0" />
+              <xs:element name="peric_dFechaInicioPeriodo" type="xs:string" minOccurs="0" />
+              <xs:element name="peric_dFechaFinPeriodo" type="xs:string" minOccurs="0" />
+              <xs:element name="PeriodoComprendido" type="xs:string" minOccurs="0" />
+              <xs:element name="asesc_vNombreAsesor" type="xs:string" minOccurs="0" />
+              <xs:element name="peemc_vNombrePersonaEmpresa" type="xs:string" minOccurs="0" />
+              <xs:element name="tablc_iIdTablaCodigoMoneda" type="xs:string" minOccurs="0" />
+              <xs:element name="tablc_iIdCodigoMoneda" type="xs:string" minOccurs="0" />
+              <xs:element name="AbreviaturaMoneda" type="xs:string" minOccurs="0" />
+              <xs:element name="MontoPrefactura" type="xs:string" minOccurs="0" />
+              <xs:element name="aatec_iIdAsunto_AreaGestion_TipoExpediente" type="xs:string" minOccurs="0" />
+              <xs:element name="aagtc_iIdAsesor_AreaGestion_TipoExpediente" type="xs:string" minOccurs="0" />
+              <xs:element name="peemc_iIdPersonaEmpresa" type="xs:string" minOccurs="0" />
+              <xs:element name="TipoPrefactura" type="xs:string" minOccurs="0" />
+              <xs:element name="DescripcionEstadoPrefactura" type="xs:string" minOccurs="0" />
+              <xs:element name="expec_iIdExpediente" type="xs:string" minOccurs="0" />
+              <xs:element name="expec_vNumeroExpediente" type="xs:string" minOccurs="0" />
+              <xs:element name="agtec_iIdAreaGestion_TipoExpediente" type="xs:string" minOccurs="0" />
+              <xs:element name="tablc_iIdCodigoTipoAsesor" type="xs:string" minOccurs="0" />
+              <xs:element name="TipoAsesor" type="xs:string" minOccurs="0" />
+              <xs:element name="tablc_iIdTablaCodigoDocumentoPago" type="xs:string" minOccurs="0" />
+              <xs:element name="TipoDocumento" type="xs:string" minOccurs="0" />
+              <xs:element name="vInstanciaActoProcesal" type="xs:string" minOccurs="0" />
+              <xs:element name="vDemandante" type="xs:string" minOccurs="0" />
+              <xs:element name="FechaActoProcesal" type="xs:string" minOccurs="0" />
+              <xs:element name="MontoPaquetePrefactura" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DtParametro">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="TipoExpediente" type="xs:string" minOccurs="0" />
+              <xs:element name="Asesor" type="xs:string" minOccurs="0" />
+              <xs:element name="Monto" type="xs:string" minOccurs="0" />
+              <xs:element name="Periodo" type="xs:string" minOccurs="0" />
+              <xs:element name="Empresa" type="xs:string" minOccurs="0" />
+              <xs:element name="TotalPaquete" type="xs:string" minOccurs="0" />
+              <xs:element name="EstadoPaquete" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

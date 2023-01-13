@@ -1,0 +1,158 @@
+<%@ Page Language="VB" AutoEventWireup="false" CodeFile="frmIndicadoresConfiguracion.aspx.vb" Inherits="UI_reportes_frmReporteNotas" %>
+<%@ Register Src="../../UserControls/ucCabecera.ascx" TagName="ucCabecera" TagPrefix="uc1" %>
+<%@ Register Src="../../UserControls/ucLineaHorizontal.ascx" TagName="ucLineaHorizontal" TagPrefix="uc3" %>
+<%@ Register Src="../../UserControls/ucPiePagina.ascx" TagName="ucPiePagina" TagPrefix="uc2" %>
+<%@ Register Assembly="eWorld.UI.Compatibility" Namespace="eWorld.UI.Compatibility" TagPrefix="ewc" %>
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+
+<html>
+<head id="head1" runat="server">
+    <title>TdP - SILMAX</title>
+    <link href="../../style/Estilos.css" type="text/css" rel="stylesheet" />
+    <script language="javascript" type="text/jscript" src="../../Script/jscript.js"></script>
+</head>
+<body class="body">
+    <form id="form1" runat="server">
+        <table id="tGeneral" border="0" cellpadding="0" cellspacing="0" style="width: 100%;text-align: center">
+            <tr>
+                <td>
+                    <table id="tWFijo" border="0" cellpadding="0" cellspacing="0" style="width: 1002px;text-align: center">
+                        <tr>
+                            <td style="width: 5px">
+                            </td>
+                            <td>
+                                <table id="tPrincipal" border="0" cellpadding="0" cellspacing="0" style="width: 100%;
+                                    text-align: center">
+                                    <tr style="height: 80px; vertical-align: top">
+                                        <!--Region de la Cabecera
+                                        <td id="cCabecera">
+                                            <uc1:ucCabecera ID="CuCabecera1" runat="server" />
+                                        </td>-->
+                                    </tr>
+                                    <tr style="width: 100%; height: 428px; vertical-align: top">
+                                        <!--Region de Trabajo del Desarrollador -->
+                                        <td style="height: 424px">
+                                            <table border="0" cellpadding="0" cellspacing="0" style="width: 100%">
+                                                <tr>
+                                                    <td style="width: 100%; height: 4px;">
+                                                        <br />
+                                                        <table border="0" cellpadding="0" cellspacing="0" style="width: 100%">
+                                                            <tr>
+                                                                <td>
+                                                                    <table border="0" cellpadding="1" cellspacing="1" style="width: 100%">
+                                                                        <tr>
+                                                                            <td align="left" class="TablaFilaTitulo" colspan="6" style="height: 19px">
+                                                                                <asp:Label ID="lblTituloPrincipal" runat="server" CssClass="TituloPrincipal">CONFIGURACIÓN</asp:Label></td>
+                                                                            <td align="center" class="TablaFilaTitulo" colspan="1" style="height: 19px">
+                                                                            </td>
+                                                                        </tr>
+                                                                        <tr>
+                                                                            <td align="right" colspan="6" style="height: 20px">
+                                                                            </td>
+                                                                            <td align="right" colspan="1" style="height: 20px">
+                                                                            </td>
+                                                                        </tr>
+                                                                        <tr>
+                                                                            <td align="right" style="width: 15%;" class="TablaColumnaEtiqueta">
+                                                                                &nbsp;</td>
+                                                                            <td class="TablaColumnaDetalle" colspan="2" style="width: 32%">
+                                                                                &nbsp;</td>
+                                                                            <td align="right" style="width: 4%;" class="TablaColumnaEtiqueta">
+                                                                            </td>
+                                                                            <td style="width: 35%;" class="TablaColumnaDetalle" colspan="2">
+                                                                            </td>
+                                                                            <td class="TablaColumnaEtiqueta" colspan="1" style="width: 35%">
+                                                                            </td>
+                                                                        </tr>
+                                                                        <tr>
+                                                                            <td align="right" style="width: 15%;" class="TablaColumnaEtiqueta">
+                                                                                <asp:Image ID="Image1" runat="server" ImageUrl="~/Images/Indicadores/indicadores1.jpg" /></td>
+                                                                            <td class="TablaColumnaDetalle" colspan="2" style="width: 32%; background-color: #ffffff;">
+                                                                                El valor obtenido luego de aplicar la formula nós indicará que porcentaje del monto
+                                                                                pretendido se ha pagado en los procesos de Secretaria General.</td>
+                                                                            <td align="center" style="width: 4%;" class="TablaColumnaEtiqueta"><asp:Image ID="Image6" runat="server" ImageUrl="~/Images/Indicadores/Z1.jpg" /></td>
+                                                                            <td style="width: 35%;" class="TablaColumnaDetalle" colspan="2">
+                                                                                </td>
+                                                                            <td class="TablaColumnaEtiqueta" colspan="1" style="width: 35%">
+                                                                            </td>
+                                                                        </tr>
+                                                                        <tr>
+                                                                            <td align="right" style="width: 15%;" class="TablaColumnaEtiqueta">
+                                                                                <asp:Image ID="Image2" runat="server" ImageUrl="~/Images/Indicadores/indicadores2.jpg" /></td>
+                                                                            <td style="width: 32%; background-color: #ffffff;" class="TablaColumnaDetalle" colspan="2">
+                                                                                El valor obtenido luego de aplicar la formula nós indicará que porcentaje del monto
+                                                                                ahorrado representa el gasto por Asesores Externos.</td>
+                                                                            <td align="right" style="width: 4%" class="TablaColumnaEtiqueta"><asp:Image ID="Image7" runat="server" ImageUrl="~/Images/Indicadores/Z2.jpg" /></td>
+                                                                            <td style="width: 35%;" class="TablaColumnaDetalle" colspan="2">
+                                                                                &nbsp; &nbsp;
+                                                                                </td>
+                                                                            <td class="TablaColumnaEtiqueta" colspan="1" style="width: 35%">
+                                                                            </td>
+                                                                        </tr>
+                                                                        <tr id="trFila1" runat="server" visible="false">
+                                                                            <td align="right" style="width: 15%;" id="TD1" class="TablaColumnaEtiqueta">
+                                                                                <asp:Image ID="Image3" runat="server" ImageUrl="~/Images/Indicadores/indicadores3.jpg" /></td>
+                                                                            <td style="width: 32%; background-color: #ffffff;" class="TablaColumnaDetalle" colspan="2">
+                                                                                &nbsp;El valor obtenido luego de aplicar la formula nós indicará que porcentaje
+                                                                                del monto ahorrado representa el gasto por Asesores Externos.</td>
+                                                                            <td align="right" style="width: 4%;" class="TablaColumnaEtiqueta"><asp:Image ID="Image8" runat="server" ImageUrl="~/Images/Indicadores/Z3.jpg" /></td>
+                                                                            <td style="width: 35%;" class="TablaColumnaDetalle" colspan="2">
+                                                                            </td>
+                                                                            <td class="TablaColumnaEtiqueta" colspan="1" style="width: 35%">
+                                                                            </td>
+                                                                        </tr>
+                                                                        <tr>
+                                                                            <td align="right" style="width: 15%;" class="TablaColumnaEtiqueta">
+                                                                                <asp:Image ID="Image4" runat="server" ImageUrl="~/Images/Indicadores/indicadores4.jpg" /></td>
+                                                                            <td class="TablaColumnaDetalle" colspan="2" style="width: 32%; background-color: #ffffff;">
+                                                                                &nbsp;El valor obtenido luego de aplicar la formula nós indicará que porcentaje
+                                                                                del monto ahorrado representa el gasto por Asesores Externos.</td>
+                                                                            <td align="right" style="width: 4%;" class="TablaColumnaEtiqueta"><asp:Image ID="Image9" runat="server" ImageUrl="~/Images/Indicadores/Z4.jpg" /></td>
+                                                                            <td style="width: 35%;" class="TablaColumnaDetalle" colspan="2"></td>
+                                                                            <td class="TablaColumnaEtiqueta" colspan="1" style="width: 35%">
+                                                                            </td>
+                                                                        </tr>
+                                                                        <tr>
+                                                                            <td align="right" style="width: 15%;" class="TablaColumnaEtiqueta">
+                                                                                <asp:Image ID="Image5" runat="server" ImageUrl="~/Images/Indicadores/indicadores5.jpg" /></td>
+                                                                            <td style="width: 32%; background-color: #ffffff;" class="TablaColumnaDetalle" colspan="2">
+                                                                                &nbsp;El valor obtenido luego de aplicar la formula nós indicará que porcentaje
+                                                                                del monto ahorrado representa el gasto por Asesores Externos.</td>
+                                                                            <td align="right" style="width: 4%;" class="TablaColumnaEtiqueta"><asp:Image ID="Image10" runat="server" ImageUrl="~/Images/Indicadores/Z5.jpg" /></td>
+                                                                            <td style="width: 35%;" class="TablaColumnaDetalle" colspan="2">
+                                                                                &nbsp;</td>
+                                                                            <td class="TablaColumnaEtiqueta" colspan="1" style="width: 35%">
+                                                                            </td>
+                                                                        </tr>
+                                                                        <tr>
+                                                                        </tr>
+                                                                        
+                                                                    </table>
+                                                                </td>
+                                                            </tr>
+                                                        </table>
+                                                        <uc3:ucLineaHorizontal ID="UcLineaHorizontal1" runat="server" />
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </td>
+                                    </tr>
+                                    <tr style="width: 100%; height: 60px; vertical-align: top">
+                                        <!--Region del Pie de Pagina-->
+                                        <td id="cPiePagina">
+                                            <uc2:ucPiePagina ID="CuPiePagina1" runat="server" />
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+    </form>
+    <script type="text/jscript">
+			<asp:Literal id="ltlMensaje" runat="server" EnableViewState="False"></asp:Literal>
+    </script>
+</body>
+</html>

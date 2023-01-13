@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dsIngreso" targetNamespace="http://tempuri.org/dsIngreso.xsd" xmlns:mstns="http://tempuri.org/dsIngreso.xsd" xmlns="http://tempuri.org/dsIngreso.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+        </Connections>
+        <Tables>
+        </Tables>
+        <Sources>
+        </Sources>
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dsIngreso" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="DIngreso">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="expec_iIdExpediente" type="xs:string" minOccurs="0" />
+              <xs:element name="expec_vNumeroExpediente" type="xs:string" minOccurs="0" />
+              <xs:element name="agtec_iIdAreaGestion_TipoExpediente" type="xs:string" minOccurs="0" />
+              <xs:element name="aatec_iIdAsunto_AreaGestion_TipoExpediente" type="xs:string" minOccurs="0" />
+              <xs:element name="tablc_vDescripcion_Asunto" type="xs:string" minOccurs="0" />
+              <xs:element name="aagtc_iIdAsesor_AreaGestion_TipoExpediente" type="xs:string" minOccurs="0" />
+              <xs:element name="asesc_vNombreAsesor" type="xs:string" minOccurs="0" />
+              <xs:element name="peemc_iIdPersonaEmpresa" type="xs:string" minOccurs="0" />
+              <xs:element name="peemc_vNombrePersonaEmpresa" type="xs:string" minOccurs="0" />
+              <xs:element name="tablc_iIdCodigoLitigante" type="xs:string" minOccurs="0" />
+              <xs:element name="attic_iIdAreaGestion_TipoExpediente_TipoIngreso" type="xs:string" minOccurs="0" />
+              <xs:element name="tablc_vDescripcion_TipoIngreso" type="xs:string" minOccurs="0" />
+              <xs:element name="ettic_dFechaRegistra" type="xs:string" minOccurs="0" />
+              <xs:element name="tablc_iIdCodigoDocumentoPago" type="xs:string" minOccurs="0" />
+              <xs:element name="tablc_vDescripcion_TipoDocumento" type="xs:string" minOccurs="0" />
+              <xs:element name="ettic_vNumeroDocumento" type="xs:string" minOccurs="0" />
+              <xs:element name="tablc_iIdCodigoMoneda" type="xs:string" minOccurs="0" />
+              <xs:element name="tablc_vDescripcion_Moneda" type="xs:string" minOccurs="0" />
+              <xs:element name="ettic_nMontoIngreso" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DtParametros">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="TipoExpediente" type="xs:string" minOccurs="0" />
+              <xs:element name="NroExpediente" type="xs:string" minOccurs="0" />
+              <xs:element name="Asunto" type="xs:string" minOccurs="0" />
+              <xs:element name="Empresa" type="xs:string" minOccurs="0" />
+              <xs:element name="Asesor" type="xs:string" minOccurs="0" />
+              <xs:element name="TipoIngreso" type="xs:string" minOccurs="0" />
+              <xs:element name="TipoDocumento" type="xs:string" minOccurs="0" />
+              <xs:element name="NroDocumento" type="xs:string" minOccurs="0" />
+              <xs:element name="Moneda" type="xs:string" minOccurs="0" />
+              <xs:element name="RangoFechaRegistro" type="xs:string" minOccurs="0" />
+              <xs:element name="Litigante" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dsGerencialProcesosAnio" targetNamespace="http://tempuri.org/dsGerencialProcesosAnio.xsd" xmlns:mstns="http://tempuri.org/dsGerencialProcesosAnio.xsd" xmlns="http://tempuri.org/dsGerencialProcesosAnio.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+        </Connections>
+        <Tables>
+        </Tables>
+        <Sources>
+        </Sources>
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dsGerencialProcesosAnio" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="dsGerencialProcesosAnio" msprop:Generator_DataSetName="dsGerencialProcesosAnio">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="DtProcesosAnio" msprop:Generator_UserTableName="DtProcesosAnio" msprop:Generator_RowDeletedName="DtProcesosAnioRowDeleted" msprop:Generator_RowChangedName="DtProcesosAnioRowChanged" msprop:Generator_RowClassName="DtProcesosAnioRow" msprop:Generator_RowChangingName="DtProcesosAnioRowChanging" msprop:Generator_RowEvArgName="DtProcesosAnioRowChangeEvent" msprop:Generator_RowEvHandlerName="DtProcesosAnioRowChangeEventHandler" msprop:Generator_TableClassName="DtProcesosAnioDataTable" msprop:Generator_TableVarName="tableDtProcesosAnio" msprop:Generator_RowDeletingName="DtProcesosAnioRowDeleting" msprop:Generator_TablePropName="DtProcesosAnio">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Area" msprop:Generator_UserColumnName="Area" msprop:Generator_ColumnPropNameInRow="Area" msprop:Generator_ColumnVarNameInTable="columnArea" msprop:Generator_ColumnPropNameInTable="AreaColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Expediente" msprop:Generator_UserColumnName="Expediente" msprop:Generator_ColumnPropNameInRow="Expediente" msprop:Generator_ColumnVarNameInTable="columnExpediente" msprop:Generator_ColumnPropNameInTable="ExpedienteColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Ene" msprop:Generator_UserColumnName="Ene" msprop:Generator_ColumnPropNameInRow="Ene" msprop:Generator_ColumnVarNameInTable="columnEne" msprop:Generator_ColumnPropNameInTable="EneColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Feb" msprop:Generator_UserColumnName="Feb" msprop:Generator_ColumnPropNameInRow="Feb" msprop:Generator_ColumnVarNameInTable="columnFeb" msprop:Generator_ColumnPropNameInTable="FebColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Mar" msprop:Generator_UserColumnName="Mar" msprop:Generator_ColumnPropNameInRow="Mar" msprop:Generator_ColumnVarNameInTable="columnMar" msprop:Generator_ColumnPropNameInTable="MarColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Abr" msprop:Generator_UserColumnName="Abr" msprop:Generator_ColumnPropNameInRow="Abr" msprop:Generator_ColumnVarNameInTable="columnAbr" msprop:Generator_ColumnPropNameInTable="AbrColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="May" msprop:Generator_UserColumnName="May" msprop:Generator_ColumnPropNameInRow="May" msprop:Generator_ColumnVarNameInTable="columnMay" msprop:Generator_ColumnPropNameInTable="MayColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Jun" msprop:Generator_UserColumnName="Jun" msprop:Generator_ColumnPropNameInRow="Jun" msprop:Generator_ColumnVarNameInTable="columnJun" msprop:Generator_ColumnPropNameInTable="JunColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Jul" msprop:Generator_UserColumnName="Jul" msprop:Generator_ColumnPropNameInRow="Jul" msprop:Generator_ColumnVarNameInTable="columnJul" msprop:Generator_ColumnPropNameInTable="JulColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Ago" msprop:Generator_UserColumnName="Ago" msprop:Generator_ColumnPropNameInRow="Ago" msprop:Generator_ColumnVarNameInTable="columnAgo" msprop:Generator_ColumnPropNameInTable="AgoColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Sep" msprop:Generator_UserColumnName="Sep" msprop:Generator_ColumnPropNameInRow="Sep" msprop:Generator_ColumnVarNameInTable="columnSep" msprop:Generator_ColumnPropNameInTable="SepColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Oct" msprop:Generator_UserColumnName="Oct" msprop:Generator_ColumnPropNameInRow="Oct" msprop:Generator_ColumnVarNameInTable="columnOct" msprop:Generator_ColumnPropNameInTable="OctColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Nov" msprop:Generator_UserColumnName="Nov" msprop:Generator_ColumnPropNameInRow="Nov" msprop:Generator_ColumnVarNameInTable="columnNov" msprop:Generator_ColumnPropNameInTable="NovColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Dic" msprop:Generator_UserColumnName="Dic" msprop:Generator_ColumnPropNameInRow="Dic" msprop:Generator_ColumnVarNameInTable="columnDic" msprop:Generator_ColumnPropNameInTable="DicColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Total" msprop:Generator_UserColumnName="Promedio1" msprop:Generator_ColumnPropNameInRow="Promedio1" msprop:Generator_ColumnVarNameInTable="columnPromedio1" msprop:Generator_ColumnPropNameInTable="Promedio1Column" type="xs:string" minOccurs="0" />
+              <xs:element name="Promedio1" msprop:Generator_UserColumnName="Promedio2" msprop:Generator_ColumnPropNameInRow="Promedio2" msprop:Generator_ColumnVarNameInTable="columnPromedio2" msprop:Generator_ColumnPropNameInTable="Promedio2Column" type="xs:string" minOccurs="0" />
+              <xs:element name="Promedio2" type="xs:string" minOccurs="0" />
+              <xs:element name="AnioCurso" type="xs:string" minOccurs="0" />
+              <xs:element name="MesInicio" type="xs:string" minOccurs="0" />
+              <xs:element name="MesFin" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DtProcesosAreaAnio" msprop:Generator_UserTableName="DtProcesosAreaAnio" msprop:Generator_RowDeletedName="DtProcesosAreaAnioRowDeleted" msprop:Generator_RowChangedName="DtProcesosAreaAnioRowChanged" msprop:Generator_RowClassName="DtProcesosAreaAnioRow" msprop:Generator_RowChangingName="DtProcesosAreaAnioRowChanging" msprop:Generator_RowEvArgName="DtProcesosAreaAnioRowChangeEvent" msprop:Generator_RowEvHandlerName="DtProcesosAreaAnioRowChangeEventHandler" msprop:Generator_TableClassName="DtProcesosAreaAnioDataTable" msprop:Generator_TableVarName="tableDtProcesosAreaAnio" msprop:Generator_RowDeletingName="DtProcesosAreaAnioRowDeleting" msprop:Generator_TablePropName="DtProcesosAreaAnio">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Area" msprop:Generator_UserColumnName="Area" msprop:Generator_ColumnPropNameInRow="Area" msprop:Generator_ColumnVarNameInTable="columnArea" msprop:Generator_ColumnPropNameInTable="AreaColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Expediente" msprop:Generator_UserColumnName="Expediente" msprop:Generator_ColumnPropNameInRow="Expediente" msprop:Generator_ColumnVarNameInTable="columnExpediente" msprop:Generator_ColumnPropNameInTable="ExpedienteColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="AnioProceso" msprop:Generator_UserColumnName="AnioProceso" msprop:Generator_ColumnPropNameInRow="AnioProceso" msprop:Generator_ColumnVarNameInTable="columnAnioProceso" msprop:Generator_ColumnPropNameInTable="AnioProcesoColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="CantidadProceso" msprop:Generator_UserColumnName="CantidadProceso" msprop:Generator_ColumnPropNameInRow="CantidadProceso" msprop:Generator_ColumnVarNameInTable="columnCantidadProceso" msprop:Generator_ColumnPropNameInTable="CantidadProcesoColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="AnioCursoInicio" type="xs:string" minOccurs="0" />
+              <xs:element name="AnioCursoFin" type="xs:string" minOccurs="0" />
+              <xs:element name="Empresa" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DtProcesosAsesoresAreas" msprop:Generator_UserTableName="DtProcesosAsesoresAreas" msprop:Generator_RowDeletedName="DtProcesosAsesoresAreasRowDeleted" msprop:Generator_RowChangedName="DtProcesosAsesoresAreasRowChanged" msprop:Generator_RowClassName="DtProcesosAsesoresAreasRow" msprop:Generator_RowChangingName="DtProcesosAsesoresAreasRowChanging" msprop:Generator_RowEvArgName="DtProcesosAsesoresAreasRowChangeEvent" msprop:Generator_RowEvHandlerName="DtProcesosAsesoresAreasRowChangeEventHandler" msprop:Generator_TableClassName="DtProcesosAsesoresAreasDataTable" msprop:Generator_TableVarName="tableDtProcesosAsesoresAreas" msprop:Generator_RowDeletingName="DtProcesosAsesoresAreasRowDeleting" msprop:Generator_TablePropName="DtProcesosAsesoresAreas">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Area" msprop:Generator_UserColumnName="Area" msprop:Generator_ColumnPropNameInRow="Area" msprop:Generator_ColumnVarNameInTable="columnArea" msprop:Generator_ColumnPropNameInTable="AreaColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Expediente" msprop:Generator_UserColumnName="Expediente" msprop:Generator_ColumnPropNameInRow="Expediente" msprop:Generator_ColumnVarNameInTable="columnExpediente" msprop:Generator_ColumnPropNameInTable="ExpedienteColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="asesc_vNombreAsesor" msprop:Generator_UserColumnName="asesc_vNombreAsesor" msprop:Generator_ColumnPropNameInRow="asesc_vNombreAsesor" msprop:Generator_ColumnVarNameInTable="columnasesc_vNombreAsesor" msprop:Generator_ColumnPropNameInTable="asesc_vNombreAsesorColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="CantidadProcesos" msprop:Generator_UserColumnName="CantidadProcesos" msprop:Generator_ColumnPropNameInRow="CantidadProcesos" msprop:Generator_ColumnVarNameInTable="columnCantidadProcesos" msprop:Generator_ColumnPropNameInTable="CantidadProcesosColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="AnioCursoInicio" type="xs:string" minOccurs="0" />
+              <xs:element name="AnioCursoFin" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DtProcesosAsesoresAreasUbicacion" msprop:Generator_UserTableName="DtProcesosAsesoresAreasUbicacion" msprop:Generator_RowDeletedName="DtProcesosAsesoresAreasUbicacionRowDeleted" msprop:Generator_RowChangedName="DtProcesosAsesoresAreasUbicacionRowChanged" msprop:Generator_RowClassName="DtProcesosAsesoresAreasUbicacionRow" msprop:Generator_RowChangingName="DtProcesosAsesoresAreasUbicacionRowChanging" msprop:Generator_RowEvArgName="DtProcesosAsesoresAreasUbicacionRowChangeEvent" msprop:Generator_RowEvHandlerName="DtProcesosAsesoresAreasUbicacionRowChangeEventHandler" msprop:Generator_TableClassName="DtProcesosAsesoresAreasUbicacionDataTable" msprop:Generator_TableVarName="tableDtProcesosAsesoresAreasUbicacion" msprop:Generator_RowDeletingName="DtProcesosAsesoresAreasUbicacionRowDeleting" msprop:Generator_TablePropName="DtProcesosAsesoresAreasUbicacion">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Area" msprop:Generator_UserColumnName="Area" msprop:Generator_ColumnPropNameInRow="Area" msprop:Generator_ColumnVarNameInTable="columnArea" msprop:Generator_ColumnPropNameInTable="AreaColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Expediente" msprop:Generator_UserColumnName="Expediente" msprop:Generator_ColumnPropNameInRow="Expediente" msprop:Generator_ColumnVarNameInTable="columnExpediente" msprop:Generator_ColumnPropNameInTable="ExpedienteColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="asesc_vNombreAsesor" msprop:Generator_UserColumnName="asesc_vNombreAsesor" msprop:Generator_ColumnPropNameInRow="asesc_vNombreAsesor" msprop:Generator_ColumnVarNameInTable="columnasesc_vNombreAsesor" msprop:Generator_ColumnPropNameInTable="asesc_vNombreAsesorColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Departamento" msprop:Generator_UserColumnName="Departamento" msprop:Generator_ColumnPropNameInRow="Departamento" msprop:Generator_ColumnVarNameInTable="columnDepartamento" msprop:Generator_ColumnPropNameInTable="DepartamentoColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="CantidadProcesos" msprop:Generator_UserColumnName="CantidadProcesos" msprop:Generator_ColumnPropNameInRow="CantidadProcesos" msprop:Generator_ColumnVarNameInTable="columnCantidadProcesos" msprop:Generator_ColumnPropNameInTable="CantidadProcesosColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="AnioCurso" type="xs:string" minOccurs="0" />
+              <xs:element name="MesCurso" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DtProcesosAnioAreaGestion" msprop:Generator_UserTableName="DtProcesosAnioAreaGestion" msprop:Generator_RowDeletedName="DtProcesosAnioAreaGestionRowDeleted" msprop:Generator_RowChangedName="DtProcesosAnioAreaGestionRowChanged" msprop:Generator_RowClassName="DtProcesosAnioAreaGestionRow" msprop:Generator_RowChangingName="DtProcesosAnioAreaGestionRowChanging" msprop:Generator_RowEvArgName="DtProcesosAnioAreaGestionRowChangeEvent" msprop:Generator_RowEvHandlerName="DtProcesosAnioAreaGestionRowChangeEventHandler" msprop:Generator_TableClassName="DtProcesosAnioAreaGestionDataTable" msprop:Generator_TableVarName="tableDtProcesosAnioAreaGestion" msprop:Generator_RowDeletingName="DtProcesosAnioAreaGestionRowDeleting" msprop:Generator_TablePropName="DtProcesosAnioAreaGestion">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Area" msprop:Generator_UserColumnName="Area" msprop:Generator_ColumnPropNameInRow="Area" msprop:Generator_ColumnVarNameInTable="columnArea" msprop:Generator_ColumnPropNameInTable="AreaColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Expediente" msprop:Generator_UserColumnName="Expediente" msprop:Generator_ColumnPropNameInRow="Expediente" msprop:Generator_ColumnVarNameInTable="columnExpediente" msprop:Generator_ColumnPropNameInTable="ExpedienteColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Anio" msprop:Generator_UserColumnName="Anio" msprop:Generator_ColumnPropNameInRow="Anio" msprop:Generator_ColumnVarNameInTable="columnAnio" msprop:Generator_ColumnPropNameInTable="AnioColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Mes" msprop:Generator_UserColumnName="Mes" msprop:Generator_ColumnPropNameInRow="Mes" msprop:Generator_ColumnVarNameInTable="columnMes" msprop:Generator_ColumnPropNameInTable="MesColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Cantidad" msprop:Generator_UserColumnName="Cantidad" msprop:Generator_ColumnPropNameInRow="Cantidad" msprop:Generator_ColumnVarNameInTable="columnCantidad" msprop:Generator_ColumnPropNameInTable="CantidadColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="TotalProcesosActual" msprop:Generator_UserColumnName="TotalProcesosActual" msprop:Generator_ColumnPropNameInRow="TotalProcesosActual" msprop:Generator_ColumnVarNameInTable="columnTotalProcesosActual" msprop:Generator_ColumnPropNameInTable="TotalProcesosActualColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="TotalProcesosAntes" msprop:Generator_UserColumnName="TotalProcesosAntes" msprop:Generator_ColumnPropNameInRow="TotalProcesosAntes" msprop:Generator_ColumnVarNameInTable="columnTotalProcesosAntes" msprop:Generator_ColumnPropNameInTable="TotalProcesosAntesColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Promedio1" msprop:Generator_UserColumnName="Promedio1" msprop:Generator_ColumnPropNameInRow="Promedio1" msprop:Generator_ColumnVarNameInTable="columnPromedio1" msprop:Generator_ColumnPropNameInTable="Promedio1Column" type="xs:string" minOccurs="0" />
+              <xs:element name="Promedio2" msprop:Generator_UserColumnName="Promedio2" msprop:Generator_ColumnPropNameInRow="Promedio2" msprop:Generator_ColumnVarNameInTable="columnPromedio2" msprop:Generator_ColumnPropNameInTable="Promedio2Column" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DtDistribucionHistoricaProcesosVigentesAsesorExterno" msprop:Generator_UserTableName="DtDistribucionHistoricaProcesosVigentesAsesorExterno" msprop:Generator_RowDeletedName="DtDistribucionHistoricaProcesosVigentesAsesorExternoRowDeleted" msprop:Generator_RowChangedName="DtDistribucionHistoricaProcesosVigentesAsesorExternoRowChanged" msprop:Generator_RowClassName="DtDistribucionHistoricaProcesosVigentesAsesorExternoRow" msprop:Generator_RowChangingName="DtDistribucionHistoricaProcesosVigentesAsesorExternoRowChanging" msprop:Generator_RowEvArgName="DtDistribucionHistoricaProcesosVigentesAsesorExternoRowChangeEvent" msprop:Generator_RowEvHandlerName="DtDistribucionHistoricaProcesosVigentesAsesorExternoRowChangeEventHandler" msprop:Generator_TableClassName="DtDistribucionHistoricaProcesosVigentesAsesorExternoDataTable" msprop:Generator_TableVarName="tableDtDistribucionHistoricaProcesosVigentesAsesorExterno" msprop:Generator_RowDeletingName="DtDistribucionHistoricaProcesosVigentesAsesorExternoRowDeleting" msprop:Generator_TablePropName="DtDistribucionHistoricaProcesosVigentesAsesorExterno">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="asesc_vNombreAsesor" msprop:Generator_UserColumnName="asesc_vNombreAsesor" msprop:Generator_ColumnPropNameInRow="asesc_vNombreAsesor" msprop:Generator_ColumnVarNameInTable="columnasesc_vNombreAsesor" msprop:Generator_ColumnPropNameInTable="asesc_vNombreAsesorColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Anio" msprop:Generator_UserColumnName="Anio" msprop:Generator_ColumnPropNameInRow="Anio" msprop:Generator_ColumnVarNameInTable="columnAnio" msprop:Generator_ColumnPropNameInTable="AnioColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="CantidadProcesos" msprop:Generator_UserColumnName="CantidadProcesos" msprop:Generator_ColumnPropNameInRow="CantidadProcesos" msprop:Generator_ColumnVarNameInTable="columnCantidadProcesos" msprop:Generator_ColumnPropNameInTable="CantidadProcesosColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="AnioCursoInicio" type="xs:string" minOccurs="0" />
+              <xs:element name="AnioCursoFin" type="xs:string" minOccurs="0" />
+              <xs:element name="AnioCursoInicio_Ingreso" type="xs:string" minOccurs="0" />
+              <xs:element name="AnioCursoFin_Ingreso" type="xs:string" minOccurs="0" />
+              <xs:element name="Localidad" type="xs:string" minOccurs="0" />
+              <xs:element name="Asunto" type="xs:string" minOccurs="0" />
+              <xs:element name="TipoLitigante" type="xs:string" minOccurs="0" />
+              <xs:element name="TextoAsunto" type="xs:string" minOccurs="0" />
+              <xs:element name="TextoLocalidad" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DtProcesosEmpresaAreaEstado" msprop:Generator_UserTableName="DtProcesosEmpresaAreaEstado" msprop:Generator_RowDeletedName="DtProcesosEmpresaAreaEstadoRowDeleted" msprop:Generator_RowChangedName="DtProcesosEmpresaAreaEstadoRowChanged" msprop:Generator_RowClassName="DtProcesosEmpresaAreaEstadoRow" msprop:Generator_RowChangingName="DtProcesosEmpresaAreaEstadoRowChanging" msprop:Generator_RowEvArgName="DtProcesosEmpresaAreaEstadoRowChangeEvent" msprop:Generator_RowEvHandlerName="DtProcesosEmpresaAreaEstadoRowChangeEventHandler" msprop:Generator_TableClassName="DtProcesosEmpresaAreaEstadoDataTable" msprop:Generator_TableVarName="tableDtProcesosEmpresaAreaEstado" msprop:Generator_RowDeletingName="DtProcesosEmpresaAreaEstadoRowDeleting" msprop:Generator_TablePropName="DtProcesosEmpresaAreaEstado">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Area" msprop:Generator_UserColumnName="Area" msprop:Generator_ColumnPropNameInRow="Area" msprop:Generator_ColumnVarNameInTable="columnArea" msprop:Generator_ColumnPropNameInTable="AreaColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Expediente" msprop:Generator_UserColumnName="Expediente" msprop:Generator_ColumnPropNameInRow="Expediente" msprop:Generator_ColumnVarNameInTable="columnExpediente" msprop:Generator_ColumnPropNameInTable="ExpedienteColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="peemc_vNombrePersonaEmpresa" msprop:Generator_UserColumnName="peemc_vNombrePersonaEmpresa" msprop:Generator_ColumnPropNameInRow="peemc_vNombrePersonaEmpresa" msprop:Generator_ColumnVarNameInTable="columnpeemc_vNombrePersonaEmpresa" msprop:Generator_ColumnPropNameInTable="peemc_vNombrePersonaEmpresaColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="TipoLitigante" msprop:Generator_UserColumnName="TipoLitigante" msprop:Generator_ColumnPropNameInRow="TipoLitigante" msprop:Generator_ColumnVarNameInTable="columnTipoLitigante" msprop:Generator_ColumnPropNameInTable="TipoLitiganteColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="EstadoExpediente" msprop:Generator_UserColumnName="EstadoExpediente" msprop:Generator_ColumnPropNameInRow="EstadoExpediente" msprop:Generator_ColumnVarNameInTable="columnEstadoExpediente" msprop:Generator_ColumnPropNameInTable="EstadoExpedienteColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Cantidad" msprop:Generator_UserColumnName="Cantidad" msprop:Generator_ColumnPropNameInRow="Cantidad" msprop:Generator_ColumnVarNameInTable="columnCantidad" msprop:Generator_ColumnPropNameInTable="CantidadColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="AnioCursoInicio" type="xs:string" minOccurs="0" />
+              <xs:element name="AnioCursoFin" type="xs:string" minOccurs="0" />
+              <xs:element name="MesInicio" type="xs:string" minOccurs="0" />
+              <xs:element name="MesFin" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DtProcesosResumenComparativo">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="AnioComparacion1" type="xs:string" minOccurs="0" />
+              <xs:element name="AnioComparacion2" type="xs:string" minOccurs="0" />
+              <xs:element name="AnioComparacionMesInicio" type="xs:string" minOccurs="0" />
+              <xs:element name="AnioComparacionMesFin" type="xs:string" minOccurs="0" />
+              <xs:element name="Area" type="xs:string" minOccurs="0" />
+              <xs:element name="Expediente" type="xs:string" minOccurs="0" />
+              <xs:element name="Anio" type="xs:string" minOccurs="0" />
+              <xs:element name="MesInicio" type="xs:string" minOccurs="0" />
+              <xs:element name="Cantidad" type="xs:string" minOccurs="0" />
+              <xs:element name="TotalProcesosA" type="xs:string" minOccurs="0" />
+              <xs:element name="TotalProcesosB" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DtCargaProcesalAsesor">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="AnioCursoInicio" type="xs:string" minOccurs="0" />
+              <xs:element name="TextoAsunto" type="xs:string" minOccurs="0" />
+              <xs:element name="Asesor" type="xs:string" minOccurs="0" />
+              <xs:element name="Area" type="xs:string" minOccurs="0" />
+              <xs:element name="Expediente" type="xs:string" minOccurs="0" />
+              <xs:element name="asesc_vNombreAsesor" type="xs:string" minOccurs="0" />
+              <xs:element name="CantidadProcesos" type="xs:string" minOccurs="0" />
+              <xs:element name="TotalProcesosAsesor" type="xs:string" minOccurs="0" />
+              <xs:element name="TotalProcesosArea" type="xs:string" minOccurs="0" />
+              <xs:element name="PorcentajeExpedienteAsesor" type="xs:string" minOccurs="0" />
+              <xs:element name="eamec_nMontoEgresoSoles" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DtProcesosIngresadosTrimestreAreas">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Area" type="xs:string" minOccurs="0" />
+              <xs:element name="Expediente" type="xs:string" minOccurs="0" />
+              <xs:element name="AnioCurso" type="xs:string" minOccurs="0" />
+              <xs:element name="Tri1" type="xs:string" minOccurs="0" />
+              <xs:element name="Tri2" type="xs:string" minOccurs="0" />
+              <xs:element name="Tri3" type="xs:string" minOccurs="0" />
+              <xs:element name="Tri4" type="xs:string" minOccurs="0" />
+              <xs:element name="Total" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DtProcesosAsignadosAsesores">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="AnioCursoInicio" type="xs:string" minOccurs="0" />
+              <xs:element name="TextoAsunto" type="xs:string" minOccurs="0" />
+              <xs:element name="TextoAsesor" type="xs:string" minOccurs="0" />
+              <xs:element name="MesInicio" type="xs:string" minOccurs="0" />
+              <xs:element name="MesFin" type="xs:string" minOccurs="0" />
+              <xs:element name="Area" type="xs:string" minOccurs="0" />
+              <xs:element name="TotalProcesosAreaExpediente" type="xs:string" minOccurs="0" />
+              <xs:element name="CostoTotalProcesos" type="xs:string" minOccurs="0" />
+              <xs:element name="TotalProcesosArea" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DtProcesosIngresadosTrimestreAreasG">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Area" type="xs:string" minOccurs="0" />
+              <xs:element name="Expediente" type="xs:string" minOccurs="0" />
+              <xs:element name="Anio" type="xs:string" minOccurs="0" />
+              <xs:element name="Trimestre" type="xs:string" minOccurs="0" />
+              <xs:element name="Cantidad" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

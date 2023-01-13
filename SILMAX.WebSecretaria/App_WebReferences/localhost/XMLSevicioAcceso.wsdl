@@ -1,0 +1,612 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://www.telefonica.com.pe/ServicioXml/Net/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" targetNamespace="http://www.telefonica.com.pe/ServicioXml/Net/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://www.telefonica.com.pe/ServicioXml/Net/">
+      <s:element name="ValidarCuentaUsuarioPorSistema">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="varCodigoSistema" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="varCuentaUsuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="varClaveSistema" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ValidarCuentaUsuarioPorSistemaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="ValidarCuentaUsuarioPorSistemaResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ValidarCIP">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="varCodigoSistema" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="CIP" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Clave" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ValidarCIPResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="ValidarCIPResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ValidarCuentaUsuarioPorSistemaDominio">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="varCodigoSistema" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="varCuentaUsuario" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ValidarCuentaUsuarioPorSistemaDominioResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="ValidarCuentaUsuarioPorSistemaDominioResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ValidarOpcionComponentePorUsuarioPorSistema">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="varCodigoSistema" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="iIdUsuario" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="NombrePagina" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ValidarOpcionComponentePorUsuarioPorSistemaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="ValidarOpcionComponentePorUsuarioPorSistemaResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ListaOpcionesPerfilUsuarioSistemaEntidad">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="varCodigoSistema" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="iIdUsuario" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ListaOpcionesPerfilUsuarioSistemaEntidadResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ListaOpcionesPerfilUsuarioSistemaEntidadResult" type="tns:ArrayOfLista_Opciones_Perfil_Usuario_SistemaBE" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfLista_Opciones_Perfil_Usuario_SistemaBE">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="Lista_Opciones_Perfil_Usuario_SistemaBE" nillable="true" type="tns:Lista_Opciones_Perfil_Usuario_SistemaBE" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="Lista_Opciones_Perfil_Usuario_SistemaBE">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="Opcic_iIdOpcion" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="Opcic_iId_Opcion_Padre" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="Opcic_vEtiqueta" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Opcic_vNombre_Pagina" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Opcic_vRuta_url_pagina" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Opcic_vDescripcion" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="Opcic_iNum_orden" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="Modc_iIdModulo" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="Moduc_vCodigoModulo" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="ListaOpcionesPerfilUsuarioSistemaDataSet">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="varCodigoSistema" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="iIdUsuario" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ListaOpcionesPerfilUsuarioSistemaDataSetResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ListaOpcionesPerfilUsuarioSistemaDataSetResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ListaOpcionPerfilAccionEntidadDataSet">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="varCodigoSistema" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="iIdUsuario" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="NombrePagina" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ListaOpcionPerfilAccionEntidadDataSetResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ListaOpcionPerfilAccionEntidadDataSetResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ListaOpcionPerfilAccionEntidad">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="varCodigoSistema" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="iIdUsuario" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="NombrePagina" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ListaOpcionPerfilAccionEntidadResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ListaOpcionPerfilAccionEntidadResult" type="tns:ArrayOfLista_Opcion_Perfil_AccionBE" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfLista_Opcion_Perfil_AccionBE">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="Lista_Opcion_Perfil_AccionBE" nillable="true" type="tns:Lista_Opcion_Perfil_AccionBE" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="Lista_Opcion_Perfil_AccionBE">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="Accic_iIdAccion" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="Accic_vNombre_Accion" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Accic_vDescripcion" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Accic_vCodigoAccion" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="Insertar_LOG_Eventos">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="IdUsuario" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="IdOpcion" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="IdAccion" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="IP_PC_Trabajo" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Insertar_LOG_EventosResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="Insertar_LOG_EventosResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="InsertarAccesoOpcionCritica">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="IdUsuario" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="IdOpcion" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="InsertarAccesoOpcionCriticaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="InsertarAccesoOpcionCriticaResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="LISTA_ASIGNACIONES_POR_SISTEMA_POR_USUARIO_Entidad">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="iCodigoAsignacion" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="varCodigoSistema" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="iIdUsuario" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="LISTA_ASIGNACIONES_POR_SISTEMA_POR_USUARIO_EntidadResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="LISTA_ASIGNACIONES_POR_SISTEMA_POR_USUARIO_EntidadResult" type="tns:ArrayOfAsignacionSistemaUsuarioXmlBE" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfAsignacionSistemaUsuarioXmlBE">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="AsignacionSistemaUsuarioXmlBE" nillable="true" type="tns:AsignacionSistemaUsuarioXmlBE" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="AsignacionSistemaUsuarioXmlBE">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="ICodigoAsignacion" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="VCodigoSistemaAsignacion" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="VDescripcionSistemaAsignacion" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="LISTA_ASIGNACIONES_POR_SISTEMA_POR_USUARIO_DataSet">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="iCodigoAsignacion" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="varCodigoSistema" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="iIdUsuario" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="LISTA_ASIGNACIONES_POR_SISTEMA_POR_USUARIO_DataSetResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="LISTA_ASIGNACIONES_POR_SISTEMA_POR_USUARIO_DataSetResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="ValidarCuentaUsuarioPorSistemaSoapIn">
+    <wsdl:part name="parameters" element="tns:ValidarCuentaUsuarioPorSistema" />
+  </wsdl:message>
+  <wsdl:message name="ValidarCuentaUsuarioPorSistemaSoapOut">
+    <wsdl:part name="parameters" element="tns:ValidarCuentaUsuarioPorSistemaResponse" />
+  </wsdl:message>
+  <wsdl:message name="ValidarCIPSoapIn">
+    <wsdl:part name="parameters" element="tns:ValidarCIP" />
+  </wsdl:message>
+  <wsdl:message name="ValidarCIPSoapOut">
+    <wsdl:part name="parameters" element="tns:ValidarCIPResponse" />
+  </wsdl:message>
+  <wsdl:message name="ValidarCuentaUsuarioPorSistemaDominioSoapIn">
+    <wsdl:part name="parameters" element="tns:ValidarCuentaUsuarioPorSistemaDominio" />
+  </wsdl:message>
+  <wsdl:message name="ValidarCuentaUsuarioPorSistemaDominioSoapOut">
+    <wsdl:part name="parameters" element="tns:ValidarCuentaUsuarioPorSistemaDominioResponse" />
+  </wsdl:message>
+  <wsdl:message name="ValidarOpcionComponentePorUsuarioPorSistemaSoapIn">
+    <wsdl:part name="parameters" element="tns:ValidarOpcionComponentePorUsuarioPorSistema" />
+  </wsdl:message>
+  <wsdl:message name="ValidarOpcionComponentePorUsuarioPorSistemaSoapOut">
+    <wsdl:part name="parameters" element="tns:ValidarOpcionComponentePorUsuarioPorSistemaResponse" />
+  </wsdl:message>
+  <wsdl:message name="ListaOpcionesPerfilUsuarioSistemaEntidadSoapIn">
+    <wsdl:part name="parameters" element="tns:ListaOpcionesPerfilUsuarioSistemaEntidad" />
+  </wsdl:message>
+  <wsdl:message name="ListaOpcionesPerfilUsuarioSistemaEntidadSoapOut">
+    <wsdl:part name="parameters" element="tns:ListaOpcionesPerfilUsuarioSistemaEntidadResponse" />
+  </wsdl:message>
+  <wsdl:message name="ListaOpcionesPerfilUsuarioSistemaDataSetSoapIn">
+    <wsdl:part name="parameters" element="tns:ListaOpcionesPerfilUsuarioSistemaDataSet" />
+  </wsdl:message>
+  <wsdl:message name="ListaOpcionesPerfilUsuarioSistemaDataSetSoapOut">
+    <wsdl:part name="parameters" element="tns:ListaOpcionesPerfilUsuarioSistemaDataSetResponse" />
+  </wsdl:message>
+  <wsdl:message name="ListaOpcionPerfilAccionEntidadDataSetSoapIn">
+    <wsdl:part name="parameters" element="tns:ListaOpcionPerfilAccionEntidadDataSet" />
+  </wsdl:message>
+  <wsdl:message name="ListaOpcionPerfilAccionEntidadDataSetSoapOut">
+    <wsdl:part name="parameters" element="tns:ListaOpcionPerfilAccionEntidadDataSetResponse" />
+  </wsdl:message>
+  <wsdl:message name="ListaOpcionPerfilAccionEntidadSoapIn">
+    <wsdl:part name="parameters" element="tns:ListaOpcionPerfilAccionEntidad" />
+  </wsdl:message>
+  <wsdl:message name="ListaOpcionPerfilAccionEntidadSoapOut">
+    <wsdl:part name="parameters" element="tns:ListaOpcionPerfilAccionEntidadResponse" />
+  </wsdl:message>
+  <wsdl:message name="Insertar_LOG_EventosSoapIn">
+    <wsdl:part name="parameters" element="tns:Insertar_LOG_Eventos" />
+  </wsdl:message>
+  <wsdl:message name="Insertar_LOG_EventosSoapOut">
+    <wsdl:part name="parameters" element="tns:Insertar_LOG_EventosResponse" />
+  </wsdl:message>
+  <wsdl:message name="InsertarAccesoOpcionCriticaSoapIn">
+    <wsdl:part name="parameters" element="tns:InsertarAccesoOpcionCritica" />
+  </wsdl:message>
+  <wsdl:message name="InsertarAccesoOpcionCriticaSoapOut">
+    <wsdl:part name="parameters" element="tns:InsertarAccesoOpcionCriticaResponse" />
+  </wsdl:message>
+  <wsdl:message name="LISTA_ASIGNACIONES_POR_SISTEMA_POR_USUARIO_EntidadSoapIn">
+    <wsdl:part name="parameters" element="tns:LISTA_ASIGNACIONES_POR_SISTEMA_POR_USUARIO_Entidad" />
+  </wsdl:message>
+  <wsdl:message name="LISTA_ASIGNACIONES_POR_SISTEMA_POR_USUARIO_EntidadSoapOut">
+    <wsdl:part name="parameters" element="tns:LISTA_ASIGNACIONES_POR_SISTEMA_POR_USUARIO_EntidadResponse" />
+  </wsdl:message>
+  <wsdl:message name="LISTA_ASIGNACIONES_POR_SISTEMA_POR_USUARIO_DataSetSoapIn">
+    <wsdl:part name="parameters" element="tns:LISTA_ASIGNACIONES_POR_SISTEMA_POR_USUARIO_DataSet" />
+  </wsdl:message>
+  <wsdl:message name="LISTA_ASIGNACIONES_POR_SISTEMA_POR_USUARIO_DataSetSoapOut">
+    <wsdl:part name="parameters" element="tns:LISTA_ASIGNACIONES_POR_SISTEMA_POR_USUARIO_DataSetResponse" />
+  </wsdl:message>
+  <wsdl:portType name="XMLSevicioAccesoSoap">
+    <wsdl:operation name="ValidarCuentaUsuarioPorSistema">
+      <wsdl:input message="tns:ValidarCuentaUsuarioPorSistemaSoapIn" />
+      <wsdl:output message="tns:ValidarCuentaUsuarioPorSistemaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ValidarCIP">
+      <wsdl:input message="tns:ValidarCIPSoapIn" />
+      <wsdl:output message="tns:ValidarCIPSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ValidarCuentaUsuarioPorSistemaDominio">
+      <wsdl:input message="tns:ValidarCuentaUsuarioPorSistemaDominioSoapIn" />
+      <wsdl:output message="tns:ValidarCuentaUsuarioPorSistemaDominioSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ValidarOpcionComponentePorUsuarioPorSistema">
+      <wsdl:input message="tns:ValidarOpcionComponentePorUsuarioPorSistemaSoapIn" />
+      <wsdl:output message="tns:ValidarOpcionComponentePorUsuarioPorSistemaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ListaOpcionesPerfilUsuarioSistemaEntidad">
+      <wsdl:input message="tns:ListaOpcionesPerfilUsuarioSistemaEntidadSoapIn" />
+      <wsdl:output message="tns:ListaOpcionesPerfilUsuarioSistemaEntidadSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ListaOpcionesPerfilUsuarioSistemaDataSet">
+      <wsdl:input message="tns:ListaOpcionesPerfilUsuarioSistemaDataSetSoapIn" />
+      <wsdl:output message="tns:ListaOpcionesPerfilUsuarioSistemaDataSetSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ListaOpcionPerfilAccionEntidadDataSet">
+      <wsdl:input message="tns:ListaOpcionPerfilAccionEntidadDataSetSoapIn" />
+      <wsdl:output message="tns:ListaOpcionPerfilAccionEntidadDataSetSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ListaOpcionPerfilAccionEntidad">
+      <wsdl:input message="tns:ListaOpcionPerfilAccionEntidadSoapIn" />
+      <wsdl:output message="tns:ListaOpcionPerfilAccionEntidadSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Insertar_LOG_Eventos">
+      <wsdl:input message="tns:Insertar_LOG_EventosSoapIn" />
+      <wsdl:output message="tns:Insertar_LOG_EventosSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="InsertarAccesoOpcionCritica">
+      <wsdl:input message="tns:InsertarAccesoOpcionCriticaSoapIn" />
+      <wsdl:output message="tns:InsertarAccesoOpcionCriticaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="LISTA_ASIGNACIONES_POR_SISTEMA_POR_USUARIO_Entidad">
+      <wsdl:input message="tns:LISTA_ASIGNACIONES_POR_SISTEMA_POR_USUARIO_EntidadSoapIn" />
+      <wsdl:output message="tns:LISTA_ASIGNACIONES_POR_SISTEMA_POR_USUARIO_EntidadSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="LISTA_ASIGNACIONES_POR_SISTEMA_POR_USUARIO_DataSet">
+      <wsdl:input message="tns:LISTA_ASIGNACIONES_POR_SISTEMA_POR_USUARIO_DataSetSoapIn" />
+      <wsdl:output message="tns:LISTA_ASIGNACIONES_POR_SISTEMA_POR_USUARIO_DataSetSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="XMLSevicioAccesoSoap" type="tns:XMLSevicioAccesoSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="ValidarCuentaUsuarioPorSistema">
+      <soap:operation soapAction="http://www.telefonica.com.pe/ServicioXml/Net/ValidarCuentaUsuarioPorSistema" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ValidarCIP">
+      <soap:operation soapAction="http://www.telefonica.com.pe/ServicioXml/Net/ValidarCIP" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ValidarCuentaUsuarioPorSistemaDominio">
+      <soap:operation soapAction="http://www.telefonica.com.pe/ServicioXml/Net/ValidarCuentaUsuarioPorSistemaDominio" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ValidarOpcionComponentePorUsuarioPorSistema">
+      <soap:operation soapAction="http://www.telefonica.com.pe/ServicioXml/Net/ValidarOpcionComponentePorUsuarioPorSistema" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ListaOpcionesPerfilUsuarioSistemaEntidad">
+      <soap:operation soapAction="http://www.telefonica.com.pe/ServicioXml/Net/ListaOpcionesPerfilUsuarioSistemaEntidad" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ListaOpcionesPerfilUsuarioSistemaDataSet">
+      <soap:operation soapAction="http://www.telefonica.com.pe/ServicioXml/Net/ListaOpcionesPerfilUsuarioSistemaDataSet" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ListaOpcionPerfilAccionEntidadDataSet">
+      <soap:operation soapAction="http://www.telefonica.com.pe/ServicioXml/Net/ListaOpcionPerfilAccionEntidadDataSet" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ListaOpcionPerfilAccionEntidad">
+      <soap:operation soapAction="http://www.telefonica.com.pe/ServicioXml/Net/ListaOpcionPerfilAccionEntidad" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Insertar_LOG_Eventos">
+      <soap:operation soapAction="http://www.telefonica.com.pe/ServicioXml/Net/Insertar_LOG_Eventos" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InsertarAccesoOpcionCritica">
+      <soap:operation soapAction="http://www.telefonica.com.pe/ServicioXml/Net/InsertarAccesoOpcionCritica" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="LISTA_ASIGNACIONES_POR_SISTEMA_POR_USUARIO_Entidad">
+      <soap:operation soapAction="http://www.telefonica.com.pe/ServicioXml/Net/LISTA_ASIGNACIONES_POR_SISTEMA_POR_USUARIO_Entidad" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="LISTA_ASIGNACIONES_POR_SISTEMA_POR_USUARIO_DataSet">
+      <soap:operation soapAction="http://www.telefonica.com.pe/ServicioXml/Net/LISTA_ASIGNACIONES_POR_SISTEMA_POR_USUARIO_DataSet" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="XMLSevicioAccesoSoap12" type="tns:XMLSevicioAccesoSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="ValidarCuentaUsuarioPorSistema">
+      <soap12:operation soapAction="http://www.telefonica.com.pe/ServicioXml/Net/ValidarCuentaUsuarioPorSistema" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ValidarCIP">
+      <soap12:operation soapAction="http://www.telefonica.com.pe/ServicioXml/Net/ValidarCIP" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ValidarCuentaUsuarioPorSistemaDominio">
+      <soap12:operation soapAction="http://www.telefonica.com.pe/ServicioXml/Net/ValidarCuentaUsuarioPorSistemaDominio" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ValidarOpcionComponentePorUsuarioPorSistema">
+      <soap12:operation soapAction="http://www.telefonica.com.pe/ServicioXml/Net/ValidarOpcionComponentePorUsuarioPorSistema" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ListaOpcionesPerfilUsuarioSistemaEntidad">
+      <soap12:operation soapAction="http://www.telefonica.com.pe/ServicioXml/Net/ListaOpcionesPerfilUsuarioSistemaEntidad" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ListaOpcionesPerfilUsuarioSistemaDataSet">
+      <soap12:operation soapAction="http://www.telefonica.com.pe/ServicioXml/Net/ListaOpcionesPerfilUsuarioSistemaDataSet" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ListaOpcionPerfilAccionEntidadDataSet">
+      <soap12:operation soapAction="http://www.telefonica.com.pe/ServicioXml/Net/ListaOpcionPerfilAccionEntidadDataSet" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ListaOpcionPerfilAccionEntidad">
+      <soap12:operation soapAction="http://www.telefonica.com.pe/ServicioXml/Net/ListaOpcionPerfilAccionEntidad" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Insertar_LOG_Eventos">
+      <soap12:operation soapAction="http://www.telefonica.com.pe/ServicioXml/Net/Insertar_LOG_Eventos" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InsertarAccesoOpcionCritica">
+      <soap12:operation soapAction="http://www.telefonica.com.pe/ServicioXml/Net/InsertarAccesoOpcionCritica" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="LISTA_ASIGNACIONES_POR_SISTEMA_POR_USUARIO_Entidad">
+      <soap12:operation soapAction="http://www.telefonica.com.pe/ServicioXml/Net/LISTA_ASIGNACIONES_POR_SISTEMA_POR_USUARIO_Entidad" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="LISTA_ASIGNACIONES_POR_SISTEMA_POR_USUARIO_DataSet">
+      <soap12:operation soapAction="http://www.telefonica.com.pe/ServicioXml/Net/LISTA_ASIGNACIONES_POR_SISTEMA_POR_USUARIO_DataSet" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="XMLSevicioAcceso">
+    <wsdl:port name="XMLSevicioAccesoSoap" binding="tns:XMLSevicioAccesoSoap">
+      <soap:address location="http://localhost:4497/ServiceAcceso/XMLSevicioAcceso.asmx" />
+    </wsdl:port>
+    <wsdl:port name="XMLSevicioAccesoSoap12" binding="tns:XMLSevicioAccesoSoap12">
+      <soap12:address location="http://localhost:4497/ServiceAcceso/XMLSevicioAcceso.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dsFichaExpediente" targetNamespace="http://tempuri.org/dsFichaExpediente.xsd" xmlns:mstns="http://tempuri.org/dsFichaExpediente.xsd" xmlns="http://tempuri.org/dsFichaExpediente.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+        </Connections>
+        <Tables>
+        </Tables>
+        <Sources>
+        </Sources>
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dsFichaExpediente" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="dsFichaExpediente" msprop:Generator_DataSetName="dsFichaExpediente">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="DtParametros" msprop:Generator_UserTableName="DtParametros" msprop:Generator_RowDeletedName="DtParametrosRowDeleted" msprop:Generator_RowChangedName="DtParametrosRowChanged" msprop:Generator_RowClassName="DtParametrosRow" msprop:Generator_RowChangingName="DtParametrosRowChanging" msprop:Generator_RowEvArgName="DtParametrosRowChangeEvent" msprop:Generator_RowEvHandlerName="DtParametrosRowChangeEventHandler" msprop:Generator_TableClassName="DtParametrosDataTable" msprop:Generator_TableVarName="tableDtParametros" msprop:Generator_RowDeletingName="DtParametrosRowDeleting" msprop:Generator_TablePropName="DtParametros">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="TipoExpediente" msprop:Generator_UserColumnName="TipoExpediente" msprop:Generator_ColumnVarNameInTable="columnTipoExpediente" msprop:Generator_ColumnPropNameInRow="TipoExpediente" msprop:Generator_ColumnPropNameInTable="TipoExpedienteColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="NroExpediente" msprop:Generator_UserColumnName="NroExpediente" msprop:Generator_ColumnVarNameInTable="columnNroExpediente" msprop:Generator_ColumnPropNameInRow="NroExpediente" msprop:Generator_ColumnPropNameInTable="NroExpedienteColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="TipoDatosComunes" type="xs:string" minOccurs="0" />
+              <xs:element name="TipoInstancias" type="xs:string" minOccurs="0" />
+              <xs:element name="TipoSeguimientos" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DtPrincipalUbicacion" msprop:Generator_UserTableName="DtPrincipalUbicacion" msprop:Generator_RowDeletedName="DtPrincipalUbicacionRowDeleted" msprop:Generator_RowChangedName="DtPrincipalUbicacionRowChanged" msprop:Generator_RowClassName="DtPrincipalUbicacionRow" msprop:Generator_RowChangingName="DtPrincipalUbicacionRowChanging" msprop:Generator_RowEvArgName="DtPrincipalUbicacionRowChangeEvent" msprop:Generator_RowEvHandlerName="DtPrincipalUbicacionRowChangeEventHandler" msprop:Generator_TableClassName="DtPrincipalUbicacionDataTable" msprop:Generator_TableVarName="tableDtPrincipalUbicacion" msprop:Generator_RowDeletingName="DtPrincipalUbicacionRowDeleting" msprop:Generator_TablePropName="DtPrincipalUbicacion">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="expec_iIdExpediente" msprop:Generator_UserColumnName="expec_iIdExpediente" msprop:Generator_ColumnVarNameInTable="columnexpec_iIdExpediente" msprop:Generator_ColumnPropNameInRow="expec_iIdExpediente" msprop:Generator_ColumnPropNameInTable="expec_iIdExpedienteColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="agtec_iIdAreaGestion_TipoExpediente" msprop:Generator_UserColumnName="agtec_iIdAreaGestion_TipoExpediente" msprop:Generator_ColumnVarNameInTable="columnagtec_iIdAreaGestion_TipoExpediente" msprop:Generator_ColumnPropNameInRow="agtec_iIdAreaGestion_TipoExpediente" msprop:Generator_ColumnPropNameInTable="agtec_iIdAreaGestion_TipoExpedienteColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="expec_vNumeroExpediente" msprop:Generator_UserColumnName="expec_vNumeroExpediente" msprop:Generator_ColumnVarNameInTable="columnexpec_vNumeroExpediente" msprop:Generator_ColumnPropNameInRow="expec_vNumeroExpediente" msprop:Generator_ColumnPropNameInTable="expec_vNumeroExpedienteColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="expec_vNumeroExpediente_Anterior" msprop:Generator_UserColumnName="expec_vNumeroExpediente_Anterior" msprop:Generator_ColumnVarNameInTable="columnexpec_vNumeroExpediente_Anterior" msprop:Generator_ColumnPropNameInRow="expec_vNumeroExpediente_Anterior" msprop:Generator_ColumnPropNameInTable="expec_vNumeroExpediente_AnteriorColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="tablc_vDescripcion_Asunto" msprop:Generator_UserColumnName="tablc_vDescripcion_Asunto" msprop:Generator_ColumnVarNameInTable="columntablc_vDescripcion_Asunto" msprop:Generator_ColumnPropNameInRow="tablc_vDescripcion_Asunto" msprop:Generator_ColumnPropNameInTable="tablc_vDescripcion_AsuntoColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="tablc_vDescripcion_Relevancia" msprop:Generator_UserColumnName="tablc_vDescripcion_Relevancia" msprop:Generator_ColumnVarNameInTable="columntablc_vDescripcion_Relevancia" msprop:Generator_ColumnPropNameInRow="tablc_vDescripcion_Relevancia" msprop:Generator_ColumnPropNameInTable="tablc_vDescripcion_RelevanciaColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="tablc_vDescripcion_ViaProcedimental" msprop:Generator_UserColumnName="tablc_vDescripcion_ViaProcedimental" msprop:Generator_ColumnVarNameInTable="columntablc_vDescripcion_ViaProcedimental" msprop:Generator_ColumnPropNameInRow="tablc_vDescripcion_ViaProcedimental" msprop:Generator_ColumnPropNameInTable="tablc_vDescripcion_ViaProcedimentalColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="expec_dFechaIngreso" msprop:Generator_UserColumnName="expec_dFechaIngreso" msprop:Generator_ColumnVarNameInTable="columnexpec_dFechaIngreso" msprop:Generator_ColumnPropNameInRow="expec_dFechaIngreso" msprop:Generator_ColumnPropNameInTable="expec_dFechaIngresoColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="expec_dFechaNotificacion" msprop:Generator_UserColumnName="expec_dFechaNotificacion" msprop:Generator_ColumnVarNameInTable="columnexpec_dFechaNotificacion" msprop:Generator_ColumnPropNameInRow="expec_dFechaNotificacion" msprop:Generator_ColumnPropNameInTable="expec_dFechaNotificacionColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="eatpc_nMontoPretension" msprop:Generator_UserColumnName="eatpc_nMontoPretension" msprop:Generator_ColumnVarNameInTable="columneatpc_nMontoPretension" msprop:Generator_ColumnPropNameInRow="eatpc_nMontoPretension" msprop:Generator_ColumnPropNameInTable="eatpc_nMontoPretensionColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="peemc_vNombrePersonaEmpresa" msprop:Generator_UserColumnName="peemc_vNombrePersonaEmpresa" msprop:Generator_ColumnVarNameInTable="columnpeemc_vNombrePersonaEmpresa" msprop:Generator_ColumnPropNameInRow="peemc_vNombrePersonaEmpresa" msprop:Generator_ColumnPropNameInTable="peemc_vNombrePersonaEmpresaColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="vRegion" msprop:Generator_UserColumnName="vRegion" msprop:Generator_ColumnVarNameInTable="columnvRegion" msprop:Generator_ColumnPropNameInRow="vRegion" msprop:Generator_ColumnPropNameInTable="vRegionColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="vDepartamento" msprop:Generator_UserColumnName="vDepartamento" msprop:Generator_ColumnVarNameInTable="columnvDepartamento" msprop:Generator_ColumnPropNameInRow="vDepartamento" msprop:Generator_ColumnPropNameInTable="vDepartamentoColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="vProvincia" msprop:Generator_UserColumnName="vProvincia" msprop:Generator_ColumnVarNameInTable="columnvProvincia" msprop:Generator_ColumnPropNameInRow="vProvincia" msprop:Generator_ColumnPropNameInTable="vProvinciaColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="vDistrito" msprop:Generator_UserColumnName="vDistrito" msprop:Generator_ColumnVarNameInTable="columnvDistrito" msprop:Generator_ColumnPropNameInRow="vDistrito" msprop:Generator_ColumnPropNameInTable="vDistritoColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="expec_vObservacionExpediente" msprop:Generator_UserColumnName="expec_vObservacionExpediente" msprop:Generator_ColumnVarNameInTable="columnexpec_vObservacionExpediente" msprop:Generator_ColumnPropNameInRow="expec_vObservacionExpediente" msprop:Generator_ColumnPropNameInTable="expec_vObservacionExpedienteColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="expec_dFechaSiniestro" msprop:Generator_UserColumnName="expec_dFechaSiniestro" msprop:Generator_ColumnVarNameInTable="columnexpec_dFechaSiniestro" msprop:Generator_ColumnPropNameInRow="expec_dFechaSiniestro" msprop:Generator_ColumnPropNameInTable="expec_dFechaSiniestroColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="tablc_vDescripcion_TipoExpediente" msprop:Generator_UserColumnName="tablc_vDescripcion_TipoExpediente" msprop:Generator_ColumnVarNameInTable="columntablc_vDescripcion_TipoExpediente" msprop:Generator_ColumnPropNameInRow="tablc_vDescripcion_TipoExpediente" msprop:Generator_ColumnPropNameInTable="tablc_vDescripcion_TipoExpedienteColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="vFormaFinalizada" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DtAsesor" msprop:Generator_UserTableName="DtAsesor" msprop:Generator_RowDeletedName="DtAsesorRowDeleted" msprop:Generator_RowChangedName="DtAsesorRowChanged" msprop:Generator_RowClassName="DtAsesorRow" msprop:Generator_RowChangingName="DtAsesorRowChanging" msprop:Generator_RowEvArgName="DtAsesorRowChangeEvent" msprop:Generator_RowEvHandlerName="DtAsesorRowChangeEventHandler" msprop:Generator_TableClassName="DtAsesorDataTable" msprop:Generator_TableVarName="tableDtAsesor" msprop:Generator_RowDeletingName="DtAsesorRowDeleting" msprop:Generator_TablePropName="DtAsesor">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="asesc_vNombreAsesor" msprop:Generator_UserColumnName="asesc_vNombreAsesor" msprop:Generator_ColumnVarNameInTable="columnasesc_vNombreAsesor" msprop:Generator_ColumnPropNameInRow="asesc_vNombreAsesor" msprop:Generator_ColumnPropNameInTable="asesc_vNombreAsesorColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="eaatc_vNombreAbogado" msprop:Generator_UserColumnName="eaatc_vNombreAbogado" msprop:Generator_ColumnVarNameInTable="columneaatc_vNombreAbogado" msprop:Generator_ColumnPropNameInRow="eaatc_vNombreAbogado" msprop:Generator_ColumnPropNameInTable="eaatc_vNombreAbogadoColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="eaatc_dFechaEncargoAsesor" msprop:Generator_UserColumnName="eaatc_dFechaEncargoAsesor" msprop:Generator_ColumnVarNameInTable="columneaatc_dFechaEncargoAsesor" msprop:Generator_ColumnPropNameInRow="eaatc_dFechaEncargoAsesor" msprop:Generator_ColumnPropNameInTable="eaatc_dFechaEncargoAsesorColumn" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DtDemandante">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="peemc_vNombrePersonaEmpresa" type="xs:string" minOccurs="0" />
+              <xs:element name="tablc_vDescripcion" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DtDemandado">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="peemc_vNombrePersonaEmpresa" type="xs:string" minOccurs="0" />
+              <xs:element name="tablc_vDescripcion" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DtSituacion">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="EstadoExpediente" type="xs:string" minOccurs="0" />
+              <xs:element name="DescripcionActoProcesal" type="xs:string" minOccurs="0" />
+              <xs:element name="Instancia" type="xs:string" minOccurs="0" />
+              <xs:element name="NombreEntidadDependencia" type="xs:string" minOccurs="0" />
+              <xs:element name="eatac_dFechaActoProcesal" type="xs:string" minOccurs="0" />
+              <xs:element name="expec_vNumeroExpediente" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DtResultados">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Procesal" type="xs:string" minOccurs="0" />
+              <xs:element name="MontoSentenciado" type="xs:string" minOccurs="0" />
+              <xs:element name="Real" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DtAcumulativo">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Estado" msdata:Caption="Procesal" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DtActoProcesal">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ActoProcesal" type="xs:string" minOccurs="0" />
+              <xs:element name="Instancia" type="xs:string" minOccurs="0" />
+              <xs:element name="NombreEntidadDependencia" type="xs:string" minOccurs="0" />
+              <xs:element name="NombreAsesor" type="xs:string" minOccurs="0" />
+              <xs:element name="atapc_iIndRequiereResolucion" type="xs:string" minOccurs="0" />
+              <xs:element name="Prefactura" type="xs:string" minOccurs="0" />
+              <xs:element name="eatac_dFechaActoProcesal" type="xs:string" minOccurs="0" />
+              <xs:element name="Visible" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DtSeguimientos">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="exsec_dFechaSeguimiento" type="xs:string" minOccurs="0" />
+              <xs:element name="exsec_vDescripcionSeguimiento" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dsSituacionExpediente" targetNamespace="http://tempuri.org/dsSituacionExpediente.xsd" xmlns:mstns="http://tempuri.org/dsSituacionExpediente.xsd" xmlns="http://tempuri.org/dsSituacionExpediente.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+        </Connections>
+        <Tables>
+        </Tables>
+        <Sources>
+        </Sources>
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dsSituacionExpediente" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Dt_SituacionExpediente">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="expec_iIdExpediente" type="xs:string" minOccurs="0" />
+              <xs:element name="expec_vNumeroExpediente" type="xs:string" minOccurs="0" />
+              <xs:element name="agtec_iIdAreaGestion_TipoExpediente" type="xs:string" minOccurs="0" />
+              <xs:element name="atapc_iIdAreaGestion_TipoExpediente_Instancia_ActoProcesal" type="xs:string" minOccurs="0" />
+              <xs:element name="tablc_vActoProcesal" type="xs:string" minOccurs="0" />
+              <xs:element name="eatac_dFechaActoProcesal" type="xs:string" minOccurs="0" />
+              <xs:element name="ateic_iIdAreaGestion_TipoExpediente_Instancia" type="xs:string" minOccurs="0" />
+              <xs:element name="tablc_vInstancia" type="xs:string" minOccurs="0" />
+              <xs:element name="asesc_vNombreAsesor" type="xs:string" minOccurs="0" />
+              <xs:element name="tablc_iIdCodigoEstadoPrefactura" type="xs:string" minOccurs="0" />
+              <xs:element name="EstadoPrefactura" type="xs:string" minOccurs="0" />
+              <xs:element name="attrc_iIdAreaGestion_TipoExpediente_TipoResolucion" type="xs:string" minOccurs="0" />
+              <xs:element name="TipoResolucion" type="xs:string" minOccurs="0" />
+              <xs:element name="atarc_dFechaResolucion" type="xs:string" minOccurs="0" />
+              <xs:element name="atrpc_iIdAreaGestion_TipoExpediente_ResultadoProcesal" type="xs:string" minOccurs="0" />
+              <xs:element name="ResultadoProcesal" type="xs:string" minOccurs="0" />
+              <xs:element name="tablc_iIdCodigoResultadoReal" type="xs:string" minOccurs="0" />
+              <xs:element name="ResultadoReal" type="xs:string" minOccurs="0" />
+              <xs:element name="etarc_iIndApelacion" type="xs:string" minOccurs="0" />
+              <xs:element name="etarc_dFechaApelacion" type="xs:string" minOccurs="0" />
+              <xs:element name="etarc_iIndResolucionConsentida" type="xs:string" minOccurs="0" />
+              <xs:element name="Moneda" type="xs:string" minOccurs="0" />
+              <xs:element name="etarc_nMontoSentencia" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Dt_Parametros">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="TipoExpediente" type="xs:string" minOccurs="0" />
+              <xs:element name="NroExpediente" type="xs:string" minOccurs="0" />
+              <xs:element name="Instancia" type="xs:string" minOccurs="0" />
+              <xs:element name="ActoProcesal" type="xs:string" minOccurs="0" />
+              <xs:element name="RangoFechaActo" type="xs:string" minOccurs="0" />
+              <xs:element name="EstadoPrefactura" type="xs:string" minOccurs="0" />
+              <xs:element name="TipoResolucion" type="xs:string" minOccurs="0" />
+              <xs:element name="Apelacion" type="xs:string" minOccurs="0" />
+              <xs:element name="ResultadoReal" type="xs:string" minOccurs="0" />
+              <xs:element name="RangoFechaResolucion" type="xs:string" minOccurs="0" />
+              <xs:element name="RangoFechaApelacion" type="xs:string" minOccurs="0" />
+              <xs:element name="Consentida" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

@@ -1,0 +1,143 @@
+﻿<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.50727</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{4B46CDCC-EE3B-41FB-8746-8B402915A6F9}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SILMAX.SQLDataLayer</RootNamespace>
+    <AssemblyName>SILMAX.SQLDataLayer</AssemblyName>
+    <SignAssembly>true</SignAssembly>
+    <AssemblyOriginatorKeyFile>SILMAX.snk</AssemblyOriginatorKeyFile>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="DataAreaGestion_TipoExpediente_CamposReporte.cs" />
+    <Compile Include="DataAreaGestion_TipoExpediente_Evaluador.cs" />
+    <Compile Include="DataAreaGestion_TipoExpediente_Evaluador_Periodo.cs" />
+    <Compile Include="DataAreaGestion_TipoExpediente_Evaluador_Rol.cs" />
+    <Compile Include="DataAreaGestion_TipoExpediente_IndicadorPeriodo.cs" />
+    <Compile Include="DataAsesor_AreaGestion_TipoExpediente_AsesorEvaluacion.cs" />
+    <Compile Include="DataEntidadDependencia.cs" />
+    <Compile Include="DataEntidadDependencia_CuentaCorriente.cs" />
+    <Compile Include="DataIndicadores.cs" />
+    <Compile Include="DataPrefacturadaHonorarioEspecial.cs" />
+    <Compile Include="DataPeriodo.cs" />
+    <Compile Include="DataProvisiones.cs" />
+    <Compile Include="DataAreaGestion_TipoExpediente.cs" />
+    <Compile Include="DataAreaGestion_TipoExpediente_Excepcion.cs" />
+    <Compile Include="DataAreaGestion_TipoExpediente_FormaFinalizacion.cs" />
+    <Compile Include="DataAreaGestion_TipoExpediente_GrupoEgreso.cs" />
+    <Compile Include="DataAreagestion_TipoExpediente_GrupoEgreso_CuadroTasa.cs" />
+    <Compile Include="DataAreagestion_TipoExpediente_GrupoEgreso_CuadroTasa_Concepto.cs" />
+    <Compile Include="DataAreaGestion_TipoExpediente_Instancia.cs" />
+    <Compile Include="DataAreaGestion_TipoExpediente_Instancia_ActoProcesal.cs" />
+    <Compile Include="DataAreaGestion_TipoExpediente_Litigante.cs" />
+    <Compile Include="DataAreaGestion_TipoExpediente_MedidaCautelar.cs" />
+    <Compile Include="DataAreaGestion_TipoExpediente_Garantia.cs" />
+    <Compile Include="DataAreaGestion_TipoExpediente_ModalidadEgreso_TipoEgreso.cs" />
+    <Compile Include="DataAreaGestion_TipoExpediente_Pretension.cs" />
+    <Compile Include="DataAreaGestion_TipoExpediente_ResultadoProcesal.cs" />
+    <Compile Include="DataAreaGestion_TipoExpediente_TipoIngreso.cs" />
+    <Compile Include="DataAreaGestion_TipoExpediente_TipoResolucion.cs" />
+    <Compile Include="DataAreaGestion_TipoExpediente_ViaProcedimental.cs" />
+    <Compile Include="DataAsesor_AreaGestion_TipoExpediente.cs" />
+    <Compile Include="DataAsesor_AreaGestion_TipoExpediente_Instancia_ActoProcesal_Peritaje.cs" />
+    <Compile Include="DataAsunto_AreaGestion_TipoExpediente.cs" />
+    <Compile Include="DataConsultasGenerales.cs" />
+    <Compile Include="DataEntidadAdministrativa.cs" />
+    <Compile Include="DataEntidadDependencia_AreaGestion_TipoExpediente.cs" />
+    <Compile Include="DataExpediente_AreaGestion_TipoExpediente_Instancia.cs" />
+    <Compile Include="DataExpediente_AreaGestion_TipoExpediente_MedidaCautelar_Fraccionamiento.cs" />
+    <Compile Include="DataExpediente_AreaGestion_TipoExpediente_Pretension.cs" />
+    <Compile Include="DataExpediente_AreaGestion_TipoExpediente_Excepcion.cs" />
+    <Compile Include="DataExpediente_AreaGestion_TipoExpediente_MedidaCautelar.cs" />
+    <Compile Include="DataAreaGestion_TipoExpediente_ModalidadEgreso.cs" />
+    <Compile Include="DataAsesor.cs" />
+    <Compile Include="DataAsunto.cs" />
+    <Compile Include="DataExpediente.cs" />
+    <Compile Include="DataExpediente_AreaGestion_TipoExpediente_Garantia.cs" />
+    <Compile Include="DataExpediente_AreaGestion_TipoExpediente_ModalidadEgreso_TipoEgreso.cs" />
+    <Compile Include="DataExpediente_AreaGestion_TipoExpediente_Pretension_Provision.cs" />
+    <Compile Include="DataExpediente_Asesor_AreaGestion_TipoExpediente.cs" />
+    <Compile Include="DataExpediente_Asesor_AreaGestion_TipoExpediente_ActoProcesal.cs" />
+    <Compile Include="DataExpediente_Asesor_AreaGestion_TipoExpediente_ActoProcesal_Resolucion.cs" />
+    <Compile Include="DataExpediente_Asesor_AreaGestion_TipoExpediente_HonorarioEspecial.cs" />
+    <Compile Include="DataExpediente_Asesor_AreaGestion_TipoExpediente_HonorarioEspecial_Fraccionamiento.cs" />
+    <Compile Include="DataExpediente_Asesor_AreaGestion_TipoExpediente_TipoIngreso.cs" />
+    <Compile Include="DataExpediente_Asesor_AreaGestion_TipoExpediente_TipoIngreso_Cobros.cs" />
+    <Compile Include="DataExpediente_Litigante.cs" />
+    <Compile Include="DataExpediente_Seguimiento.cs" />
+    <Compile Include="DataCompetencia.cs" />
+    <Compile Include="DataPeriodo_AreaGestion_TipoExpediente.cs" />
+    <Compile Include="DataPersonaEmpresa.cs" />
+    <Compile Include="DataPersonaEmpresa_AreaGestion_TipoExpediente_AprobadorPago.cs" />
+    <Compile Include="DataPrefacturada.cs" />
+    <Compile Include="DataReporteComite.cs" />
+    <Compile Include="DataReporteGeneral.cs" />
+    <Compile Include="DataReporteGerenciales.cs" />
+    <Compile Include="DataReportePorMateria.cs" />
+    <Compile Include="DataTablaTablas.cs" />
+    <Compile Include="DataTipoCambio.cs" />
+    <Compile Include="DataUbigeo.cs" />
+    <Compile Include="DataUsuario.cs" />
+    <Compile Include="dbCadenaConeccion.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SilmaxParametros.cs" />
+    <Compile Include="SQLHelper.cs" />
+    <Compile Include="Transaccion.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="SILMAX.snk" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SILMAX.Common\SILMAX.Common.csproj">
+      <Project>{5AE8F69C-ECA6-42B1-8C9B-676FE958FBA2}</Project>
+      <Name>SILMAX.Common</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SILMAX.Entity\SILMAX.Entity.csproj">
+      <Project>{3AA664F6-9DAA-43A7-A7FC-C035BAD35BB6}</Project>
+      <Name>SILMAX.Entity</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
